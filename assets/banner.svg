@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-labelledby="t d">
+  <title id="t">deslop</title>
+  <desc id="d">A generic AI-made landing page with a purple gradient, sparkle pill and three icon cards gets swept into a clean, designed page with one headline, a real image and one orange button.</desc>
+  <defs>
+    <linearGradient id="slopbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/>
+      <stop offset="0.55" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f0abfc" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#f0abfc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9fb4cf"/>
+      <stop offset="1" stop-color="#e8c3a2"/>
+    </linearGradient>
+    <path id="spark" d="M0,-10 C1.2,-2 2,-1.2 10,0 C2,1.2 1.2,2 0,10 C-1.2,2 -2,1.2 -10,0 C-2,-1.2 -1.2,-2 0,-10Z"/>
+    <clipPath id="slopclip"><rect x="0" y="0" width="330" height="250" rx="18"/></clipPath>
+    <clipPath id="cleanclip"><rect x="0" y="0" width="330" height="250" rx="10"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="440" fill="#14171a"/>
+  <!-- faint grid -->
+  <g stroke="#ffffff" stroke-opacity="0.04">
+    <path d="M0 110H1280M0 220H1280M0 330H1280M320 0V440M640 0V440M960 0V440"/>
+  </g>
+
+  <!-- wordmark -->
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="176" fill="#f4f4f1" font-size="104" font-weight="800" letter-spacing="-5">deslop</text>
+    <rect x="68" y="196" width="88" height="8" fill="#ff7a1a"/>
+    <text x="66" y="250" fill="#c9cdd1" font-size="24" font-weight="500">Find the AI slop. Remove it.</text>
+    <text x="66" y="282" fill="#c9cdd1" font-size="24" font-weight="500">Ship UI that looks designed.</text>
+    <text x="66" y="356" fill="#8a9096" font-size="17" font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace">$ npx skills add Masai2005/deslop</text>
+  </g>
+
+  <!-- SLOP card (tilted, messy) -->
+  <g transform="translate(470 92) rotate(-4 165 125)">
+    <g clip-path="url(#slopclip)">
+      <rect width="330" height="250" fill="url(#slopbg)"/>
+      <circle cx="250" cy="60" r="110" fill="url(#glow)"/>
+      <circle cx="60" cy="210" r="90" fill="url(#glow)" opacity="0.6"/>
+      <!-- pill -->
+      <rect x="88" y="26" width="154" height="24" rx="12" fill="#ffffff" fill-opacity="0.22" stroke="#ffffff" stroke-opacity="0.5"/>
+      <use href="#spark" transform="translate(104 38) scale(0.6)" fill="#fff"/>
+      <text x="116" y="43" fill="#fff" font-size="11" font-weight="700" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" letter-spacing="1.5">INTRODUCING AI</text>
+      <!-- headline with one italic word -->
+      <text x="165" y="88" text-anchor="middle" fill="#fff" font-size="27" font-family="Georgia, 'Times New Roman', serif">The <tspan font-style="italic">future</tspan> of work</text>
+      <text x="165" y="110" text-anchor="middle" fill="#ffffff" fill-opacity="0.8" font-size="11" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Seamlessly elevate your workflow.</text>
+      <!-- two buttons with arrows -->
+      <rect x="78" y="122" width="82" height="24" rx="12" fill="#fff"/>
+      <text x="119" y="138" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Get started →</text>
+      <rect x="170" y="122" width="82" height="24" rx="12" fill="none" stroke="#fff"/>
+      <text x="211" y="138" text-anchor="middle" fill="#fff" font-size="11" font-weight="700" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Learn more →</text>
+      <!-- three icon cards -->
+      <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" fill="#fff">
+        <rect x="22" y="164" width="88" height="64" rx="12" fill="#fff" fill-opacity="0.16" stroke="#fff" stroke-opacity="0.35"/>
+        <rect x="121" y="164" width="88" height="64" rx="12" fill="#fff" fill-opacity="0.16" stroke="#fff" stroke-opacity="0.35"/>
+        <rect x="220" y="164" width="88" height="64" rx="12" fill="#fff" fill-opacity="0.16" stroke="#fff" stroke-opacity="0.35"/>
+        <rect x="34" y="174" width="20" height="20" rx="6" fill="#fff" fill-opacity="0.35"/>
+        <rect x="133" y="174" width="20" height="20" rx="6" fill="#fff" fill-opacity="0.35"/>
+        <rect x="232" y="174" width="20" height="20" rx="6" fill="#fff" fill-opacity="0.35"/>
+        <text x="34" y="214">Fast</text><text x="133" y="214">Secure</text><text x="232" y="214">Simple</text>
+      </g>
+      <!-- pulsing dot -->
+      <circle cx="304" cy="24" r="5" fill="#22c55e"/>
+      <circle cx="304" cy="24" r="10" fill="none" stroke="#22c55e" stroke-opacity="0.6"/>
+    </g>
+    <!-- sparkles flying off -->
+    <use href="#spark" transform="translate(-14 30) scale(1.4)" fill="#f0abfc"/>
+    <use href="#spark" transform="translate(338 236)" fill="#c4b5fd"/>
+  </g>
+
+  <!-- sweep arrow -->
+  <g transform="translate(818 210)" fill="none" stroke="#ff7a1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 0 C24 -30 52 -30 72 0"/>
+    <path d="M60 -6 L72 0 L76 -13"/>
+  </g>
+
+  <!-- CLEAN card -->
+  <g transform="translate(906 96)">
+    <rect x="6" y="10" width="330" height="250" rx="10" fill="#000" fill-opacity="0.35"/>
+    <g clip-path="url(#cleanclip)">
+      <rect width="330" height="250" fill="#f4f4f1"/>
+      <!-- nav -->
+      <text x="20" y="30" fill="#1c2430" font-size="11" font-weight="800" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">TIDEWATER</text>
+      <text x="310" y="30" text-anchor="end" fill="#5b6470" font-size="10" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Pricing    Log in</text>
+      <!-- headline -->
+      <text x="20" y="76" fill="#1c2430" font-size="26" font-weight="800" letter-spacing="-1" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Know before</text>
+      <text x="20" y="104" fill="#1c2430" font-size="26" font-weight="800" letter-spacing="-1" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">you launch.</text>
+      <text x="20" y="130" fill="#5b6470" font-size="11" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Tide and wind, for your put-in.</text>
+      <!-- one CTA -->
+      <rect x="20" y="144" width="98" height="28" rx="6" fill="#ff7a1a"/>
+      <text x="69" y="162" text-anchor="middle" fill="#1c2430" font-size="11" font-weight="700" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">Check today</text>
+      <!-- real-world image: dawn over water -->
+      <g transform="translate(212 52)">
+        <rect width="100" height="178" rx="6" fill="url(#sky)"/>
+        <circle cx="62" cy="104" r="15" fill="#ffd2a8"/>
+        <rect y="108" width="100" height="70" fill="#3e5a78"/>
+        <path d="M0 108 L18 96 L33 104 L50 92 L69 104 L86 98 L100 106 V112 H0Z" fill="#2c4058"/>
+        <path d="M10 140 H44 M24 150 H76 M58 130 H92" stroke="#9fb4cf" stroke-opacity="0.6" stroke-width="2"/>
+        <path d="M34 124 Q50 118 66 124 L62 127 Q50 123 38 127Z" fill="#ff7a1a"/>
+      </g>
+      <!-- tide line data, the product itself -->
+      <path d="M20 214 C50 190 80 236 110 210 S160 196 176 212" fill="none" stroke="#1c2430" stroke-width="2"/>
+      <rect x="62" y="196" width="40" height="30" fill="#ff7a1a" fill-opacity="0.18"/>
+      <text x="20" y="240" fill="#5b6470" font-size="9" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" style="font-variant-numeric: tabular-nums">06:10 – 08:40 safe window</text>
+    </g>
+  </g>
+
+  <!-- labels -->
+  <g font-family="ui-monospace, 'SF Mono', Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2">
+    <text x="636" y="392" text-anchor="middle" fill="#a78bfa">BEFORE: 9 TELLS</text>
+    <text x="1071" y="392" text-anchor="middle" fill="#ff7a1a">AFTER: 0</text>
+  </g>
+</svg>

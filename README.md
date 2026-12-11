@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.svg" alt="deslop: a purple, sparkly AI landing page gets swept into a clean, designed one" width="100%"></p>
+
 # deslop
 
 A skill for coding agents (Claude Code, Codex, Copilot CLI, Gemini CLI) that finds the patterns that make interfaces look AI-generated, removes them, and builds web and mobile UI to a clear standard instead.
@@ -12,6 +14,8 @@ It covers:
 - **Psychology:** laws of UX and conversion techniques, each with an honest use. Dark patterns are excluded.
 - **Before → after examples:** login, OTP, like button, landing page, portfolio, paywall.
 - **`slop-scan`:** a zero-dependency Node scanner that flags the mechanical tells in HTML, CSS, JSX/TSX, Vue, Svelte, Astro, Dart, Swift and Kotlin.
+
+<p align="center"><img src="assets/before-after.svg" alt="Before and after of a phone verification screen: a lavender gradient with a 'Verify Code →' button becomes a plain 'Enter the code' screen that fills from SMS and submits on its own" width="100%"></p>
 
 ## Install
 
@@ -64,6 +68,12 @@ npx github:Masai2005/deslop scan ./src
 `--json` gives machine-readable output. `--strict` exits 1 when any file stacks 3+ tells, which is useful in CI.
 
 The scanner only catches mechanical tells. Hierarchy, copy and imagery still need the skill's judgment pass.
+
+## Spot the slop
+
+If your landing page has collected all nine, this skill is for you.
+
+<p align="center"><img src="assets/meme-starter-pack.svg" alt="The AI Landing Page Starter Pack: a gradient nobody asked for, a pill above the headline, one random italic word, three icon cards, a pulsing green dot, stats from nowhere, arrows on every button, a cream background, and 'Welcome back!' with a wave" width="80%"></p>
 
 ## Tested
 

@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780" role="img" aria-labelledby="t d">
+  <title id="t">Before and after: phone verification screen</title>
+  <desc id="d">Left, the slop version: a lavender gradient, Title Case heading, an emoji badge, empty boxes, a gradient Verify Code button with an arrow and a countdown. Right, the deslopped version: neutral, "Enter the code", where it was sent, big digits filled from an SMS suggestion, no button, and a Verified check.</desc>
+  <defs>
+    <linearGradient id="lav" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0e7ff"/><stop offset="0.5" stop-color="#ede9fe"/><stop offset="1" stop-color="#fce7f3"/>
+    </linearGradient>
+    <linearGradient id="btn" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#a855f7"/>
+    </linearGradient>
+    <radialGradient id="blob" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#c4b5fd" stop-opacity="0.9"/><stop offset="1" stop-color="#c4b5fd" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#7dd3fc"/><stop offset="0.5" stop-color="#c4b5fd"/><stop offset="1" stop-color="#fda4af"/>
+    </linearGradient>
+    <clipPath id="screenL"><rect x="0" y="0" width="300" height="620" rx="38"/></clipPath>
+    <clipPath id="screenR"><rect x="0" y="0" width="300" height="620" rx="38"/></clipPath>
+    <style>
+      .ui { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }
+      .note { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; font-size: 17px; fill: #3b4149; }
+    </style>
+  </defs>
+
+  <rect width="1200" height="780" fill="#f4f4f1"/>
+
+  <!-- ===== BEFORE ===== -->
+  <g transform="translate(110 70)">
+    <rect x="-10" y="-10" width="320" height="640" rx="46" fill="#1c1f24"/>
+    <g clip-path="url(#screenL)">
+      <rect width="300" height="620" fill="url(#lav)"/>
+      <circle cx="250" cy="120" r="140" fill="url(#blob)"/>
+      <circle cx="40" cy="520" r="120" fill="url(#blob)"/>
+      <rect x="110" y="14" width="80" height="22" rx="11" fill="#1c1f24"/>
+      <!-- card -->
+      <rect x="22" y="120" width="256" height="390" rx="26" fill="#ffffff" fill-opacity="0.85" stroke="#ffffff"/>
+      <circle cx="150" cy="168" r="26" fill="#ede9fe"/>
+      <text x="150" y="178" text-anchor="middle" font-size="26">📱</text>
+      <text class="ui" x="150" y="226" text-anchor="middle" font-size="19" font-weight="800" fill="#1e1b4b">Verify Your Phone Number</text>
+      <text class="ui" x="150" y="250" text-anchor="middle" font-size="11.5" fill="#6b7280">We've sent a 6-digit verification code to</text>
+      <text class="ui" x="150" y="266" text-anchor="middle" font-size="11.5" fill="#6b7280">your phone. Please enter it below to continue!</text>
+      <g fill="#fff" stroke="#c7d2fe" stroke-width="1.5">
+        <rect x="38" y="290" width="32" height="42" rx="9" stroke="#6366f1" stroke-width="2.5"/>
+        <rect x="76" y="290" width="32" height="42" rx="9"/>
+        <rect x="114" y="290" width="32" height="42" rx="9"/>
+        <rect x="152" y="290" width="32" height="42" rx="9"/>
+        <rect x="190" y="290" width="32" height="42" rx="9"/>
+        <rect x="228" y="290" width="32" height="42" rx="9"/>
+      </g>
+      <rect x="38" y="356" width="222" height="46" rx="23" fill="url(#btn)"/>
+      <text class="ui" x="149" y="385" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Verify Code →</text>
+      <text class="ui" x="150" y="430" text-anchor="middle" font-size="11.5" fill="#6b7280">Didn't receive the code? <tspan fill="#6366f1" font-weight="700">Resend</tspan></text>
+      <text class="ui" x="150" y="456" text-anchor="middle" font-size="11.5" fill="#9ca3af">⏱ Code expires in 04:59</text>
+    </g>
+    <!-- stamp -->
+    <g transform="translate(232 54) rotate(12)">
+      <rect x="-62" y="-24" width="124" height="48" rx="6" fill="none" stroke="#dc2626" stroke-width="4"/>
+      <text class="ui" x="0" y="11" text-anchor="middle" font-size="30" font-weight="900" fill="#dc2626" letter-spacing="3">SLOP</text>
+    </g>
+  </g>
+
+  <!-- notes BEFORE -->
+  <g transform="translate(450 150)">
+    <text class="ui" x="0" y="0" font-size="15" font-weight="800" fill="#dc2626" letter-spacing="2">BEFORE</text>
+    <text class="note" x="0" y="34">Lavender gradient + glow blobs</text>
+    <text class="note" x="0" y="62">Title Case heading, emoji badge</text>
+    <text class="note" x="0" y="90">Two lines saying what's obvious</text>
+    <text class="note" x="0" y="118">Gradient button with an arrow</text>
+    <text class="note" x="0" y="146">Countdown pressure</text>
+    <text class="note" x="0" y="174">Type six digits by hand</text>
+  </g>
+
+  <!-- arrow -->
+  <g transform="translate(560 380)" fill="none" stroke="#ff7a1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 0 H70"/><path d="M56 -12 L70 0 L56 12"/>
+  </g>
+
+  <!-- notes AFTER -->
+  <g transform="translate(450 470)">
+    <text class="ui" x="0" y="0" font-size="15" font-weight="800" fill="#0f766e" letter-spacing="2">AFTER</text>
+    <text class="note" x="0" y="34">Says where the code went</text>
+    <text class="note" x="0" y="62">Fills from the SMS in one tap</text>
+    <text class="note" x="0" y="90">No button: submits on digit six</text>
+    <text class="note" x="0" y="118">Big tabular digits</text>
+    <text class="note" x="0" y="146">Ring while checking, then a check</text>
+  </g>
+
+  <!-- ===== AFTER ===== -->
+  <g transform="translate(790 70)">
+    <rect x="-10" y="-10" width="320" height="640" rx="46" fill="#1c1f24"/>
+    <g clip-path="url(#screenR)">
+      <rect width="300" height="620" fill="#fbfbf9"/>
+      <rect x="110" y="14" width="80" height="22" rx="11" fill="#1c1f24"/>
+      <!-- back chevron -->
+      <path d="M30 70 l-9 9 l9 9" fill="none" stroke="#1c2430" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="ui" x="26" y="146" font-size="30" font-weight="800" fill="#1c2430" letter-spacing="-0.8">Enter the code</text>
+      <text class="ui" x="26" y="174" font-size="14" fill="#5b6470">Sent to <tspan fill="#1c2430" font-weight="600">+1 (415) 555‑0132</tspan></text>
+      <!-- digits -->
+      <g class="ui" font-size="30" font-weight="700" fill="#1c2430" text-anchor="middle" style="font-variant-numeric: tabular-nums">
+        <rect x="26" y="206" width="38" height="54" rx="10" fill="#fff" stroke="#d4d6d9"/>
+        <rect x="68" y="206" width="38" height="54" rx="10" fill="#fff" stroke="#d4d6d9"/>
+        <rect x="110" y="206" width="38" height="54" rx="10" fill="#fff" stroke="#d4d6d9"/>
+        <rect x="152" y="206" width="38" height="54" rx="10" fill="#fff" stroke="#d4d6d9"/>
+        <rect x="194" y="206" width="38" height="54" rx="10" fill="#fff" stroke="#d4d6d9"/>
+        <rect x="236" y="206" width="38" height="54" rx="10" fill="#fff" stroke="#d4d6d9"/>
+        <text x="45" y="244">4</text><text x="87" y="244">8</text><text x="129" y="244">2</text>
+        <text x="171" y="244">9</text><text x="213" y="244">1</text><text x="255" y="244">1</text>
+      </g>
+      <!-- verifying ring + check -->
+      <circle cx="150" cy="340" r="34" fill="none" stroke="url(#ring)" stroke-width="5"/>
+      <path d="M135 341 l10 10 l20 -22" fill="none" stroke="#0f766e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text class="ui" x="150" y="402" text-anchor="middle" font-size="15" font-weight="600" fill="#0f766e">Verified</text>
+      <text class="ui" x="150" y="446" text-anchor="middle" font-size="13" fill="#5b6470">Didn't get it? <tspan fill="#1c2430" font-weight="600" text-decoration="underline">Send again</tspan></text>
+      <!-- keyboard SMS suggestion -->
+      <rect x="0" y="490" width="300" height="130" fill="#d7d9dc"/>
+      <rect x="70" y="502" width="160" height="40" rx="9" fill="#ffffff"/>
+      <text class="ui" x="150" y="519" text-anchor="middle" font-size="10" fill="#6b7280">From Messages</text>
+      <text class="ui" x="150" y="535" text-anchor="middle" font-size="14" font-weight="700" fill="#1c2430" style="font-variant-numeric: tabular-nums">482 911</text>
+      <g fill="#fff">
+        <rect x="8" y="554" width="88" height="28" rx="5"/><rect x="106" y="554" width="88" height="28" rx="5"/><rect x="204" y="554" width="88" height="28" rx="5"/>
+        <rect x="8" y="586" width="88" height="28" rx="5"/><rect x="106" y="586" width="88" height="28" rx="5"/><rect x="204" y="586" width="88" height="28" rx="5"/>
+      </g>
+      <g class="ui" font-size="15" fill="#1c2430" text-anchor="middle">
+        <text x="52" y="574">1</text><text x="150" y="574">2</text><text x="248" y="574">3</text>
+        <text x="52" y="606">4</text><text x="150" y="606">5</text><text x="248" y="606">6</text>
+      </g>
+    </g>
+    <!-- stamp -->
+    <g transform="translate(232 54) rotate(-8)">
+      <rect x="-82" y="-24" width="164" height="48" rx="6" fill="#f4f4f1" stroke="#0f766e" stroke-width="4"/>
+      <text class="ui" x="0" y="11" text-anchor="middle" font-size="26" font-weight="900" fill="#0f766e" letter-spacing="3">DESLOPPED</text>
+    </g>
+  </g>
+
+  <text class="mono" x="600" y="752" text-anchor="middle" font-size="15" fill="#6b7280">iOS textContentType="oneTimeCode" · Android autoComplete="sms-otp" · web autocomplete="one-time-code"</text>
+</svg>
