@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/banner.svg" alt="deslop: a purple, sparkly AI landing page gets swept into a clean, designed one" width="100%"></p>
+
 # deslop
 
 A skill for coding agents (Claude Code, Codex, Copilot CLI, Gemini CLI) that finds the patterns that make interfaces look AI-generated, removes them, and builds web and mobile UI to a clear standard instead.
@@ -12,6 +14,8 @@ It covers:
 - **Psychology:** laws of UX and conversion techniques, each with an honest use. Dark patterns are excluded.
 - **Before → after examples:** login, OTP, like button, landing page, portfolio, paywall.
 - **`slop-scan`:** a zero-dependency Node scanner that flags the mechanical tells in HTML, CSS, JSX/TSX, Vue, Svelte, Astro, Dart, Swift and Kotlin.
+
+<p align="center"><img src="assets/before-after.svg" alt="Before and after of a phone verification screen: a lavender gradient with a 'Verify Code →' button becomes a plain 'Enter the code' screen that fills from SMS and submits on its own" width="100%"></p>
 
 ## Install
 
@@ -65,6 +69,12 @@ npx github:Masai2005/deslop scan ./src
 
 The scanner only catches mechanical tells. Hierarchy, copy and imagery still need the skill's judgment pass.
 
+## Spot the slop
+
+If your landing page has collected all nine, this skill is for you.
+
+<p align="center"><img src="assets/meme-starter-pack.svg" alt="The AI Landing Page Starter Pack: a gradient nobody asked for, a pill above the headline, one random italic word, three icon cards, a pulsing green dot, stats from nowhere, arrows on every button, a cream background, and 'Welcome back!' with a wave" width="80%"></p>
+
 ## Tested
 
 The skill was checked the TDD way: an agent built the same landing page and React Native login/OTP screens without the skill, then again with it. Without the skill, the scanner flagged 9 tells on the landing page and 4 on the login screen: Inter, an indigo→violet gradient, emoji icons, "Welcome back!", made-up stats and fade-up animations.
@@ -76,6 +86,8 @@ With the skill, the same agent named the product's world ("a kayaker in the car 
 The patterns are distilled from Charles Liu's ([@charles.unemployed](https://www.instagram.com/charles.unemployed/)) design posts, among them "20 AI Design Slop Indicators", "20 Ways to Unslop AI Designs", "20 AI Design Trends", the "Removing AI Slop" days, the accent-colour series, the animation, typography and design-rule lists, and the fonts lists. They also draw on the sources he credits: Emil Kowalski, Dan Liu, and Laws of UX. The skill rewrites everything in its own words. Post-by-post notes are in [docs/research-notes.md](docs/research-notes.md).
 
 This project is not affiliated with Charles Liu or Instagram.
+
+README images use emoji from [Twemoji](https://github.com/jdecked/twemoji) (graphics © Twitter and contributors, [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and icons from [Lucide](https://lucide.dev) ([ISC](https://github.com/lucide-icons/lucide/blob/main/LICENSE)).
 
 ## License
 

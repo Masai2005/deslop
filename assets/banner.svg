@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 440" width="1280" height="440" role="img" aria-labelledby="t d">
+  <title id="t">deslop</title>
+  <desc id="d">A generic AI-made landing page with a purple gradient, sparkles, a rocket button and three icon cards gets swept by a broom into a clean, designed page with one headline, a real image and one orange button.</desc>
+  <defs>
+    <linearGradient id="slopbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1"/><stop offset="0.55" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#f0abfc" stop-opacity="0.9"/><stop offset="1" stop-color="#f0abfc" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fa6c4"/><stop offset="0.7" stop-color="#e9c2a0"/><stop offset="1" stop-color="#f3d2b3"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+    <clipPath id="slopclip"><rect width="340" height="256" rx="20"/></clipPath>
+    <clipPath id="cleanclip"><rect width="340" height="256" rx="10"/></clipPath>
+    <clipPath id="photoclip"><rect width="104" height="186" rx="6"/></clipPath>
+    <style>
+      .sans { font-family: -apple-system, 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, 'SF Mono', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1280" height="440" fill="#121417"/>
+  <g stroke="#ffffff" stroke-opacity="0.045"><path d="M0 110H1280M0 220H1280M0 330H1280M320 0V440M640 0V440M960 0V440"/></g>
+
+  <!-- wordmark -->
+  <g class="sans">
+    <text x="62" y="174" fill="#f4f4f1" font-size="108" font-weight="800" letter-spacing="-5.5">deslop</text>
+    <rect x="68" y="196" width="92" height="8" rx="1" fill="#ff7a1a"/>
+    <text x="66" y="250" fill="#c9cdd1" font-size="24" font-weight="500">Find the AI slop. Remove it.</text>
+    <text x="66" y="282" fill="#c9cdd1" font-size="24" font-weight="500">Ship UI that looks designed.</text>
+  </g>
+  <rect x="62" y="326" width="352" height="44" rx="8" fill="#1d2126" stroke="#2c3137"/>
+  <text class="mono" x="80" y="354" fill="#8a9096" font-size="16">$</text>
+  <text class="mono" x="98" y="354" fill="#e6e8ea" font-size="16">npx skills add Masai2005/deslop</text>
+
+  <!-- SLOP card -->
+  <g transform="translate(462 86) rotate(-4 170 128)">
+    <g filter="url(#shadow)"><rect width="340" height="256" rx="20" fill="#8b5cf6"/></g>
+    <g clip-path="url(#slopclip)">
+      <rect width="340" height="256" fill="url(#slopbg)"/>
+      <circle cx="262" cy="56" r="116" fill="url(#glow)"/>
+      <circle cx="56" cy="220" r="96" fill="url(#glow)" opacity="0.6"/>
+      <!-- live dot -->
+      <circle cx="26" cy="24" r="5" fill="#4ade80"/><circle cx="26" cy="24" r="10" fill="none" stroke="#4ade80" stroke-opacity="0.55" stroke-width="2"/>
+      <text class="sans" x="38" y="28" fill="#fff" font-size="10" font-weight="700" letter-spacing="1">LIVE</text>
+      <!-- pill -->
+      <rect x="92" y="24" width="156" height="26" rx="13" fill="#ffffff" fill-opacity="0.2" stroke="#ffffff" stroke-opacity="0.55"/>
+      <svg x="102" y="29" width="16" height="16" viewBox="0 0 36 36"><path fill="#FFAC33" d="M34.347 16.893l-8.899-3.294-3.323-10.891c-.128-.42-.517-.708-.956-.708-.439 0-.828.288-.956.708l-3.322 10.891-8.9 3.294c-.393.146-.653.519-.653.938 0 .418.26.793.653.938l8.895 3.293 3.324 11.223c.126.424.516.715.959.715.442 0 .833-.291.959-.716l3.324-11.223 8.896-3.293c.391-.144.652-.518.652-.937 0-.418-.261-.792-.653-.938z"/><path fill="#FFCC4D" d="M14.347 27.894l-2.314-.856-.9-3.3c-.118-.436-.513-.738-.964-.738-.451 0-.846.302-.965.737l-.9 3.3-2.313.856c-.393.145-.653.52-.653.938 0 .418.26.793.653.938l2.301.853.907 3.622c.112.444.511.756.97.756.459 0 .858-.312.97-.757l.907-3.622 2.301-.853c.393-.144.653-.519.653-.937 0-.418-.26-.793-.653-.937zM10.009 6.231l-2.364-.875-.876-2.365c-.145-.393-.519-.653-.938-.653-.418 0-.792.26-.938.653l-.875 2.365-2.365.875c-.393.146-.653.52-.653.938 0 .418.26.793.653.938l2.365.875.875 2.365c.146.393.52.653.938.653.418 0 .792-.26.938-.653l.875-2.365 2.365-.875c.393-.146.653-.52.653-.938 0-.418-.26-.792-.653-.938z"/></svg>
+      <text class="sans" x="124" y="42" fill="#fff" font-size="10.5" font-weight="700" letter-spacing="1.4">INTRODUCING AI</text>
+      <!-- headline -->
+      <text x="170" y="90" text-anchor="middle" fill="#fff" font-size="28" font-family="Georgia, 'Times New Roman', serif">The <tspan font-style="italic">future</tspan> of work</text>
+      <text class="sans" x="170" y="112" text-anchor="middle" fill="#fff" fill-opacity="0.85" font-size="11">Seamlessly elevate your workflow.</text>
+      <!-- buttons -->
+      <rect x="74" y="124" width="98" height="28" rx="14" fill="#fff"/>
+      <text class="sans" x="88" y="142" fill="#6d28d9" font-size="11" font-weight="700">Get started</text>
+      <svg x="152" y="131" width="14" height="14" viewBox="0 0 36 36"><path fill="#A0041E" d="M1 17l8-7 16 1 1 16-7 8s.001-5.999-6-12-12-6-12-6z"/><path fill="#FFAC33" d="M.973 35s-.036-7.979 2.985-11S15 21.187 15 21.187 14.999 29 11.999 32c-3 3-11.026 3-11.026 3z"/><circle fill="#FFCC4D" cx="8.999" cy="27" r="4"/><path fill="#55ACEE" d="M35.999 0s-10 0-22 10c-6 5-6 14-4 16s11 2 16-4c10-12 10-22 10-22z"/><path d="M26.999 5c-1.623 0-3.013.971-3.641 2.36.502-.227 1.055-.36 1.641-.36 2.209 0 4 1.791 4 4 0 .586-.133 1.139-.359 1.64 1.389-.627 2.359-2.017 2.359-3.64 0-2.209-1.791-4-4-4z"/><path fill="#A0041E" d="M8 28s0-4 1-5 13.001-10.999 14-10-9.001 13-10.001 14S8 28 8 28z"/></svg>
+      <rect x="180" y="124" width="92" height="28" rx="14" fill="none" stroke="#fff" stroke-width="1.5"/>
+      <text class="sans" x="194" y="142" fill="#fff" font-size="11" font-weight="700">Learn more</text>
+      <svg x="254" y="131" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14" />
+  <path d="m12 5 7 7-7 7" /></svg>
+      <!-- three icon cards -->
+      <g class="sans" font-size="10" font-weight="600" fill="#fff">
+        <rect x="20" y="168" width="94" height="68" rx="14" fill="#fff" fill-opacity="0.16" stroke="#fff" stroke-opacity="0.35"/>
+        <rect x="123" y="168" width="94" height="68" rx="14" fill="#fff" fill-opacity="0.16" stroke="#fff" stroke-opacity="0.35"/>
+        <rect x="226" y="168" width="94" height="68" rx="14" fill="#fff" fill-opacity="0.16" stroke="#fff" stroke-opacity="0.35"/>
+        <rect x="31" y="178" width="26" height="26" rx="8" fill="#fff" fill-opacity="0.3"/>
+        <rect x="134" y="178" width="26" height="26" rx="8" fill="#fff" fill-opacity="0.3"/>
+        <rect x="237" y="178" width="26" height="26" rx="8" fill="#fff" fill-opacity="0.3"/>
+        <text x="31" y="224">Fast</text><text x="134" y="224">Secure</text><text x="237" y="224">Simple</text>
+      </g>
+      <svg x="36" y="183" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z" /></svg>
+      <svg x="139" y="183" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z" />
+  <path d="m9 12 2 2 4-4" /></svg>
+      <svg x="242" y="183" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" />
+  <path d="M8 14s1.5 2 4 2 4-2 4-2" />
+  <line x1="9" x2="9.01" y1="9" y2="9" />
+  <line x1="15" x2="15.01" y1="9" y2="9" /></svg>
+    </g>
+    <!-- sparkles flying off -->
+    <svg x="-30" y="-18" width="40" height="40" viewBox="0 0 36 36"><path fill="#FFAC33" d="M34.347 16.893l-8.899-3.294-3.323-10.891c-.128-.42-.517-.708-.956-.708-.439 0-.828.288-.956.708l-3.322 10.891-8.9 3.294c-.393.146-.653.519-.653.938 0 .418.26.793.653.938l8.895 3.293 3.324 11.223c.126.424.516.715.959.715.442 0 .833-.291.959-.716l3.324-11.223 8.896-3.293c.391-.144.652-.518.652-.937 0-.418-.261-.792-.653-.938z"/><path fill="#FFCC4D" d="M14.347 27.894l-2.314-.856-.9-3.3c-.118-.436-.513-.738-.964-.738-.451 0-.846.302-.965.737l-.9 3.3-2.313.856c-.393.145-.653.52-.653.938 0 .418.26.793.653.938l2.301.853.907 3.622c.112.444.511.756.97.756.459 0 .858-.312.97-.757l.907-3.622 2.301-.853c.393-.144.653-.519.653-.937 0-.418-.26-.793-.653-.937zM10.009 6.231l-2.364-.875-.876-2.365c-.145-.393-.519-.653-.938-.653-.418 0-.792.26-.938.653l-.875 2.365-2.365.875c-.393.146-.653.52-.653.938 0 .418.26.793.653.938l2.365.875.875 2.365c.146.393.52.653.938.653.418 0 .792-.26.938-.653l.875-2.365 2.365-.875c.393-.146.653-.52.653-.938 0-.418-.26-.792-.653-.938z"/></svg>
+    <svg x="322" y="222" width="28" height="28" viewBox="0 0 36 36"><path fill="#FFAC33" d="M34.347 16.893l-8.899-3.294-3.323-10.891c-.128-.42-.517-.708-.956-.708-.439 0-.828.288-.956.708l-3.322 10.891-8.9 3.294c-.393.146-.653.519-.653.938 0 .418.26.793.653.938l8.895 3.293 3.324 11.223c.126.424.516.715.959.715.442 0 .833-.291.959-.716l3.324-11.223 8.896-3.293c.391-.144.652-.518.652-.937 0-.418-.261-.792-.653-.938z"/><path fill="#FFCC4D" d="M14.347 27.894l-2.314-.856-.9-3.3c-.118-.436-.513-.738-.964-.738-.451 0-.846.302-.965.737l-.9 3.3-2.313.856c-.393.145-.653.52-.653.938 0 .418.26.793.653.938l2.301.853.907 3.622c.112.444.511.756.97.756.459 0 .858-.312.97-.757l.907-3.622 2.301-.853c.393-.144.653-.519.653-.937 0-.418-.26-.793-.653-.937zM10.009 6.231l-2.364-.875-.876-2.365c-.145-.393-.519-.653-.938-.653-.418 0-.792.26-.938.653l-.875 2.365-2.365.875c-.393.146-.653.52-.653.938 0 .418.26.793.653.938l2.365.875.875 2.365c.146.393.52.653.938.653.418 0 .792-.26.938-.653l.875-2.365 2.365-.875c.393-.146.653-.52.653-.938 0-.418-.26-.792-.653-.938z"/></svg>
+    <svg x="300" y="-26" width="30" height="30" viewBox="0 0 36 36"><path fill="#F4900C" d="M35 19c0-2.062-.367-4.039-1.04-5.868-.46 5.389-3.333 8.157-6.335 6.868-2.812-1.208-.917-5.917-.777-8.164.236-3.809-.012-8.169-6.931-11.794 2.875 5.5.333 8.917-2.333 9.125-2.958.231-5.667-2.542-4.667-7.042-3.238 2.386-3.332 6.402-2.333 9 1.042 2.708-.042 4.958-2.583 5.208-2.84.28-4.418-3.041-2.963-8.333C2.52 10.965 1 14.805 1 19c0 9.389 7.611 17 17 17s17-7.611 17-17z"/><path fill="#FFCC4D" d="M28.394 23.999c.148 3.084-2.561 4.293-4.019 3.709-2.106-.843-1.541-2.291-2.083-5.291s-2.625-5.083-5.708-6c2.25 6.333-1.247 8.667-3.08 9.084-1.872.426-3.753-.001-3.968-4.007C7.352 23.668 6 26.676 6 30c0 .368.023.73.055 1.09C9.125 34.124 13.342 36 18 36s8.875-1.876 11.945-4.91c.032-.36.055-.722.055-1.09 0-2.187-.584-4.236-1.606-6.001z"/></svg>
+  </g>
+
+  <!-- broom sweep -->
+  <g transform="translate(822 196)" fill="none" stroke="#ff7a1a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M0 22 C24 -8 52 -8 72 22"/><path d="M58 18 L72 22 L76 8"/>
+  </g>
+  <svg x="832" y="128" width="52" height="52" viewBox="0 0 36 36"><path fill="#C1694F" d="M19.175 16.825c-.706-.706-.706-1.861 0-2.567L32.433 1C33.139.294 34.294.294 35 1c.706.706.706 1.861 0 2.567L21.742 16.825c-.706.706-1.861.706-2.567 0z"/><path fill="#66757F" d="M8.839 27.365l-.204-.204c-.941-.941-.941-2.48 0-3.42l8.35-8.35c.941-.941 2.48-.941 3.42 0l.204.204c.941.941.941 2.48 0 3.42l-8.35 8.35c-.94.941-2.48.941-3.42 0z"/><path fill="#FFCC4D" d="M19.389 26.341c1.688-1.688.671-5.441-1.809-7.921s-6.233-3.497-7.921-1.809L0 26.16 9.84 36l9.549-9.659z"/><path fill="#FFAC33" d="M2.02 28.18l8.66-8.658.58.58L2.6 28.76zm1.74 1.74l8.66-8.659.58.58-8.66 8.66zm1.74 1.74L14.158 23l.58.58-8.66 8.66zm1.74 1.74l8.659-8.66.58.58-8.66 8.659z"/><path fill="#55ACEE" d="M9.875 16.43c-.073.059-.149.114-.216.181L7.46 18.779l9.761 9.761 2.167-2.199c.067-.067.123-.143.181-.216L9.875 16.43z"/><path fill="#269" d="M8.882 18.221l.235-.568 9.225 9.224-.572.232z"/></svg>
+
+  <!-- CLEAN card -->
+  <g transform="translate(908 92)">
+    <g filter="url(#shadow)"><rect width="340" height="256" rx="10" fill="#f4f4f1"/></g>
+    <g clip-path="url(#cleanclip)">
+      <rect width="340" height="256" fill="#f4f4f1"/>
+      <g class="sans">
+        <text x="20" y="30" fill="#1c2430" font-size="11" font-weight="800" letter-spacing="0.6">TIDEWATER</text>
+        <text x="318" y="30" text-anchor="end" fill="#5b6470" font-size="10">Pricing     Log in</text>
+        <text x="20" y="74" fill="#1c2430" font-size="27" font-weight="800" letter-spacing="-1">Know before</text>
+        <text x="20" y="104" fill="#1c2430" font-size="27" font-weight="800" letter-spacing="-1">you launch.</text>
+        <text x="20" y="126" fill="#5b6470" font-size="11">Tide and wind, for your put-in.</text>
+        <rect x="20" y="140" width="104" height="30" rx="6" fill="#ff7a1a"/>
+        <text x="72" y="159" text-anchor="middle" fill="#1c2430" font-size="11" font-weight="700">Check today</text>
+      </g>
+      <!-- product data -->
+      <svg x="20" y="186" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#5b6470" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6c.6.5 1.2 1 2.5 1C7 7 7 5 9.5 5c2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+  <path d="M2 12c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" />
+  <path d="M2 18c.6.5 1.2 1 2.5 1 2.5 0 2.5-2 5-2 2.6 0 2.4 2 5 2 2.5 0 2.5-2 5-2 1.3 0 1.9.5 2.5 1" /></svg>
+      <text class="sans" x="40" y="197" fill="#5b6470" font-size="10">Slack tide 06:52</text>
+      <svg x="126" y="186" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#5b6470" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.8 19.6A2 2 0 1 0 14 16H2" />
+  <path d="M17.5 8a2.5 2.5 0 1 1 2 4H2" />
+  <path d="M9.8 4.4A2 2 0 1 1 11 8H2" /></svg>
+      <text class="sans" x="146" y="197" fill="#5b6470" font-size="10">6 kn SW</text>
+      <path d="M20 232 C48 210 76 252 104 228 S152 214 186 230" fill="none" stroke="#1c2430" stroke-width="2"/>
+      <rect x="60" y="212" width="42" height="34" fill="#ff7a1a" fill-opacity="0.2"/>
+      <!-- photo -->
+      <g transform="translate(218 50)">
+        <g clip-path="url(#photoclip)">
+          <rect width="104" height="186" fill="url(#sky)"/>
+          <circle cx="64" cy="112" r="15" fill="#ffd7ae"/>
+          <rect y="116" width="104" height="70" fill="#3e5a78"/>
+          <path d="M0 116 L18 102 L33 111 L50 98 L69 111 L86 104 L104 113 V120 H0Z" fill="#2c4058"/>
+          <path d="M10 148 H44 M24 158 H76 M58 138 H92" stroke="#a9bcd4" stroke-opacity="0.6" stroke-width="2"/>
+          <path d="M34 132 Q50 126 66 132 L62 135 Q50 131 38 135Z" fill="#ff7a1a"/>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <g class="mono" font-size="14" font-weight="700" letter-spacing="2">
+    <text x="632" y="398" text-anchor="middle" fill="#a78bfa">BEFORE: 9 TELLS</text>
+    <text x="1078" y="398" text-anchor="middle" fill="#ff7a1a">AFTER: 0</text>
+  </g>
+</svg>
