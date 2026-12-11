@@ -15,28 +15,23 @@ It covers:
 
 ## Install
 
-### Option 1: script (Claude Code, plus other agents)
+One command (needs Node 18.17+):
 
 ```bash
-git clone https://github.com/Masai2005/deslop.git
+npx github:Masai2005/deslop
 ```
 
-```bash
-cd deslop && ./install.sh
-```
-
-Options:
+That copies the skill to `~/.claude/skills/deslop`. Options:
 
 | Flag | Effect |
 |---|---|
-| `--link` | Symlink instead of copy, so `git pull` updates it |
 | `--agents` | Also install to `~/.agents/skills` (Codex, Copilot CLI, Gemini CLI) |
 | `--project DIR` | Install into `DIR/.claude/skills` for one project only |
-| `--uninstall` | Remove it |
+| `--uninstall` | Remove it (pass the same `--agents` / `--project` flags) |
 
-### Option 2: Claude Code plugin
+Run it again any time to update.
 
-The repo is also a plugin marketplace:
+### Or as a Claude Code plugin
 
 ```bash
 claude plugin marketplace add Masai2005/deslop
@@ -46,9 +41,7 @@ claude plugin marketplace add Masai2005/deslop
 claude plugin install deslop@deslop
 ```
 
-### Option 3: by hand
-
-Copy `skills/deslop` to `~/.claude/skills/deslop`.
+Pick one method; installing both gives Claude two copies of the skill.
 
 ## Use
 
@@ -57,7 +50,7 @@ The skill loads by itself when you ask an agent to build, restyle or review UI, 
 Run the scanner directly:
 
 ```bash
-node ~/.claude/skills/deslop/scripts/slop-scan.mjs ./src
+npx github:Masai2005/deslop scan ./src
 ```
 
 `--json` gives machine-readable output. `--strict` exits 1 when any file stacks 3+ tells, which is useful in CI.

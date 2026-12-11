@@ -1,0 +1,28 @@
+{
+  "name": "@masai2005/deslop",
+  "version": "1.1.0",
+  "description": "Agent skill that finds and removes AI-slop patterns in web and mobile UI, and builds to a clear standard of great design.",
+  "type": "module",
+  "bin": {
+    "deslop": "bin/deslop.mjs"
+  },
+  "files": [
+    "bin/",
+    "skills/",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": ["claude-code", "agent-skill", "design", "ui", "ux", "mobile", "ai-slop"],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Masai2005/deslop.git"
+  },
+  "homepage": "https://github.com/Masai2005/deslop",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}
