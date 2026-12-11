@@ -87,6 +87,8 @@ The patterns are distilled from Charles Liu's ([@charles.unemployed](https://www
 
 This project is not affiliated with Charles Liu or Instagram.
 
+README images use emoji from [Twemoji](https://github.com/jdecked/twemoji) (graphics © Twitter and contributors, [CC-BY 4.0](https://creativecommons.org/licenses/by/4.0/)) and icons from [Lucide](https://lucide.dev) ([ISC](https://github.com/lucide-icons/lucide/blob/main/LICENSE)).
+
 ## License
 
 MIT
