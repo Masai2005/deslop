@@ -15,13 +15,21 @@ It covers:
 
 ## Install
 
-One command (needs Node 18.17+):
+Run this and follow the prompt to install it into your coding agents (Claude Code, Codex, Cursor, Copilot, Gemini CLI and more):
+
+```bash
+npx skills add Masai2005/deslop
+```
+
+Needs Node 18.17+. Update later with `npx skills update`.
+
+### Or with this repo's own installer
 
 ```bash
 npx github:Masai2005/deslop
 ```
 
-That copies the skill to `~/.claude/skills/deslop`. Options:
+That copies the skill to `~/.claude/skills/deslop` with no prompts. Options:
 
 | Flag | Effect |
 |---|---|
@@ -41,7 +49,7 @@ claude plugin marketplace add Masai2005/deslop
 claude plugin install deslop@deslop
 ```
 
-Pick one method; installing both gives Claude two copies of the skill.
+Pick one method; installing more than one gives Claude duplicate copies of the skill.
 
 ## Use
 
