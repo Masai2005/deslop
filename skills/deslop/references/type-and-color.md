@@ -1,0 +1,55 @@
+# Type and colour
+
+## Fonts
+
+The default fonts AI reaches for are a tell on their own. Avoid as the main typeface unless the brand already uses them:
+**Inter, Roboto, Arial, Geist, Space Grotesk, Bricolage Grotesque, Instrument Sans, Instrument Serif, Fraunces, Playfair Display, JetBrains Mono, Space Mono.**
+
+Pick by the feeling the product needs (many are commercial; check licences, and fall back to a free face in the same family where noted):
+
+| Feeling | Options |
+|---|---|
+| Clean Swiss | ABC Diatype, TWK Lausanne, Switzer*, Saans, Areal, Strichpunkt Sans |
+| Friendly | Studio Feixen Sans, PP Mori, Aeonik, Degular, GT Walsheim, Circular |
+| Some personality | Apfel Grotezk*, Aktiv Grotesk, ABC Favorit, Familjen Grotesk*, ABC Monument Grotesk, ABC Oracle |
+| Techy / mono | ABC Diatype Mono, Söhne Mono, GT America Mono, IBM Plex Mono*, Commit Mono*, Departure Mono* |
+| Vintage | Editorial New, ABC Arizona, ABC Marist, Concrette, GT Super, Blazeface |
+| Modern serif | Tiempos Fine, Reckless, Signifier, Canela, Luperca, Domaine Display |
+| Soft serif | EB Garamond*, Exposure, GT Alpina, Mioya, Tiempos Text, Lyon Text |
+| Fun | Gautreaux, Hobeaux, Obviously, Absans, GT Maru, 5by7 |
+
+\* free or open licence.
+
+On mobile, the system font (SF Pro / Roboto) is the right default for UI text; spend the brand typeface on headlines.
+
+Rules: one family (or one display + one text face) per product. Mono only for code, IDs and numbers. Emphasis by size and weight, not random italics.
+
+## Colour: the accent method
+
+1. **Base colours from the product's world.** Two or three swatches from one family: a background (≈60%), a secondary surface or text colour (≈30%).
+2. **One accent (≈10%)**, contrasting in temperature: warm page → cool accent, cool page → warm accent. Use the colour wheel; the complement or a split-complement works.
+3. **The accent is often already in the product.** Pull it from the hero photo or the object (glacier blue from the ice; velvet green from the chair).
+4. **The accent goes on whatever you're selling**: the primary CTA, the product, the price. Nowhere decorative.
+5. **Less is more.** If the accent appears in more than two or three places on a screen, it stops working (Von Restorff: the one thing that's different is the one people remember).
+6. **Don't pick an accent just because you like it.** It must fit the base colours and the subject.
+
+Examples that work:
+- Crepe paper (bg) + deep teal + hibiscus pink accent → a jazz night poster.
+- Bone + iron brown + clay → ceramics studio "Fired twice".
+- Prussian blue + ivory + saffron accent → a gymnastics final.
+- Dusk blue + midnight navy + sunset orange splash → "Done by morning."
+- Chalk white + jet black + electric lime on the product → a golf training device.
+
+## Palette mechanics
+
+- Build in OKLCH. Keep lightness steps even.
+- Tint neutrals toward the brand hue.
+- Alpha borders and dividers.
+- Check contrast for every text/background pair (4.5:1 body).
+- Dark mode is a separate palette, not an inversion: lighter surfaces for elevation, slightly desaturated accent.
+
+## Styles worth doing on purpose (not by default)
+
+- **Neo-Swiss:** big sans title, strict grid, one B&W photo, one loud colour; add grain, a huge title, foreign script used as shape.
+- **Editorial:** a real serif, generous margins, real photography.
+- Retro/technical (dithering, pixel type, ASCII): only when the brand is about it, and then fully committed.

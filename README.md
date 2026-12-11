@@ -1,0 +1,81 @@
+# deslop
+
+A skill for coding agents (Claude Code, Codex, Copilot CLI, Gemini CLI) that finds the patterns that make interfaces look AI-generated, removes them, and builds web and mobile UI to a clear standard instead.
+
+It covers:
+
+- **Slop catalogue:** 50+ tells (purple gradients, a cream background with Instrument Serif, pills above headlines, three icon cards, sparkles, pulsing dots, made-up stats, "seamless", scroll fade-ins…), each paired with what to do instead.
+- **Web:** landing-page structure, layout, type, OKLCH colour, forms, errors, accessibility.
+- **Mobile:** thumb-zone CTAs, native sheets, haptics, springs, OTP autofill and auto-submit, password fields, skeletons, a 0→10 paywall ladder, App Store screenshots.
+- **Motion:** easing, durations, origin-aware popovers, staggering, odometer numbers, reduced motion.
+- **Type and colour:** fonts that don't read as AI defaults, and the 60/30/10 accent method.
+- **Psychology:** laws of UX and conversion techniques, each with an honest use. Dark patterns are excluded.
+- **Before → after examples:** login, OTP, like button, landing page, portfolio, paywall.
+- **`slop-scan`:** a zero-dependency Node scanner that flags the mechanical tells in HTML, CSS, JSX/TSX, Vue, Svelte, Astro, Dart, Swift and Kotlin.
+
+## Install
+
+### Option 1: script (Claude Code, plus other agents)
+
+```bash
+git clone https://github.com/Masai2005/deslop.git
+```
+
+```bash
+cd deslop && ./install.sh
+```
+
+Options:
+
+| Flag | Effect |
+|---|---|
+| `--link` | Symlink instead of copy, so `git pull` updates it |
+| `--agents` | Also install to `~/.agents/skills` (Codex, Copilot CLI, Gemini CLI) |
+| `--project DIR` | Install into `DIR/.claude/skills` for one project only |
+| `--uninstall` | Remove it |
+
+### Option 2: Claude Code plugin
+
+The repo is also a plugin marketplace:
+
+```bash
+claude plugin marketplace add Masai2005/deslop
+```
+
+```bash
+claude plugin install deslop@deslop
+```
+
+### Option 3: by hand
+
+Copy `skills/deslop` to `~/.claude/skills/deslop`.
+
+## Use
+
+The skill loads by itself when you ask an agent to build, restyle or review UI, or say "this looks AI-made", "unslop this" or "de-slop". You can also name it: *"use the deslop skill on src/app"*.
+
+Run the scanner directly:
+
+```bash
+node ~/.claude/skills/deslop/scripts/slop-scan.mjs ./src
+```
+
+`--json` gives machine-readable output. `--strict` exits 1 when any file stacks 3+ tells, which is useful in CI.
+
+The scanner only catches mechanical tells. Hierarchy, copy and imagery still need the skill's judgment pass.
+
+## Tested
+
+The skill was checked the TDD way: an agent built the same landing page and React Native login/OTP screens without the skill, then again with it. Without the skill, the scanner flagged 9 tells on the landing page and 4 on the login screen: Inter, an indigo→violet gradient, emoji icons, "Welcome back!", made-up stats and fade-up animations.
+
+With the skill, the same agent named the product's world ("a kayaker in the car park at dawn") and used one free grotesk, a sea-teal base and a single buoy-orange accent on the CTA. The headline read "Know before you load the boat." It invented no stats, used no scroll animations, and built the OTP with SMS autofill, auto-submit, haptics and a shake on a wrong code. Scanner result: 0 tells. The gaps it reported (no photos, no real proof yet) are now covered in the skill.
+
+## Credit
+
+The patterns are distilled from Charles Liu's ([@charles.unemployed](https://www.instagram.com/charles.unemployed/)) design posts, among them "20 AI Design Slop Indicators", "20 Ways to Unslop AI Designs", "20 AI Design Trends", the "Removing AI Slop" days, the accent-colour series, the animation, typography and design-rule lists, and the fonts lists. They also draw on the sources he credits: Emil Kowalski, Dan Liu, and Laws of UX. The skill rewrites everything in its own words. Post-by-post notes are in [docs/research-notes.md](docs/research-notes.md).
+
+This project is not affiliated with Charles Liu or Instagram.
+
+## License
+
+MIT

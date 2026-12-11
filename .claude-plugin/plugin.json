@@ -1,0 +1,21 @@
+{
+  "name": "deslop",
+  "description": "Find and remove AI-slop patterns in web and mobile UI, and build to a clear standard of great design (layout, type, colour, motion, mobile, psychology).",
+  "version": "1.0.0",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "ui",
+    "ux",
+    "frontend",
+    "mobile",
+    "react-native",
+    "ai-slop",
+    "skill"
+  ],
+  "author": {
+    "name": "Masai2005"
+  },
+  "repository": "https://github.com/Masai2005/deslop",
+  "homepage": "https://github.com/Masai2005/deslop"
+}

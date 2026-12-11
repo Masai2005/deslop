@@ -1,0 +1,14 @@
+{
+  "name": "deslop",
+  "owner": {
+    "name": "Masai2005"
+  },
+  "plugins": [
+    {
+      "name": "deslop",
+      "source": "./",
+      "description": "Find and remove AI-slop patterns in web and mobile UI, and build to a clear standard of great design."
+    }
+  ],
+  "description": "Skill for removing AI-slop patterns from web and mobile UI."
+}

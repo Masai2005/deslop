@@ -1,0 +1,80 @@
+# Slop catalogue
+
+Each entry: **the tell** → why it reads as AI → **what to do instead**.
+One tell on its own is fine. Three or more on one screen and the screen reads as generated.
+
+## Layout and structure
+
+| Tell | Why it's slop | Do instead |
+|---|---|---|
+| Everything in a card | Cards are the model's default container; the page becomes a grid of boxes with no hierarchy | Group with spacing and alignment. Use a card only for an object you can act on as a unit |
+| Cards nested in cards | Doubles the borders and padding, and the inner radius rarely matches | Flatten. If you must nest, inner radius = outer radius − padding |
+| Three icon cards in a row ("Fast · Secure · Simple") | The most common AI features section | Show the product doing the thing: a screenshot, a live demo, a single sentence with proof |
+| Numbered sections (01 / 02 / 03) | Decorative order on content that has no sequence | Number only real steps in a process |
+| Decorative flowcharts and node diagrams | Look technical but explain nothing | A diagram only when it shows the real mechanism |
+| Infinite canvas / "drag to explore" heroes | A trend reused without a reason | Use it only when browsing a space *is* the product |
+| Endless marquees (logos, testimonials) | Motion filler; nobody reads moving text | A static row of real logos, or one strong quote |
+| Sections that fade or slide in on scroll | Delays content and makes the page feel slow | Content is there when you arrive; animate only on interaction |
+| Redundant labels ("Email" label + "Enter your email" placeholder + helper text saying the same) | Noise | Say it once |
+| Filler badges ("New", "Beta", "AI-powered", "✓ Free forever") | Badge spam dilutes the one badge that matters | Delete them unless they change a decision |
+| Several equal-weight CTAs | Hick's law: more choices, slower decisions | One primary button; demote the rest to links or a secondary style |
+
+## Type
+
+| Tell | Why | Do instead |
+|---|---|---|
+| Instrument Serif headlines | The current AI-default display serif | Pick a serif with intent (see type-and-color.md) |
+| One random *italic* word in the headline | Fake emphasis; it rarely matches what's important | Emphasise with size or weight, or rewrite the line |
+| ALL-CAPS eyebrows over every heading | Adds a line of text that says nothing | Remove; keep one only where it carries real info (a date, a category) |
+| Pill above the headline ("✨ Now with AI") | The most recognisable hero template | Let the headline open the page |
+| Inter / Roboto / Arial / Geist / Space Grotesk / Bricolage / Fraunces / Playfair / JetBrains Mono / Space Mono everywhere | The fonts models default to | Choose from type-and-color.md, or match the user's brand |
+| Mono font used for decoration | Mono should mean code, data or tabular values | Mono only where content is code, IDs or numbers in columns |
+| Little dots between words ("Fast · Private · Free", interpuncts) | A copy tic | Write a sentence, or use a real list |
+| Headlines that break badly (a lone word on line two) | Unbalanced wrap | `text-wrap: balance` on headings, `pretty` on paragraphs; rewrite if needed |
+
+## Colour and surface
+
+| Tell | Why | Do instead |
+|---|---|---|
+| Purple/indigo → pink/violet gradients | The default AI palette | Base colours from the product's world, plus one accent |
+| Blurry glow blobs behind the hero | Atmosphere with no meaning | A real image, or a flat, considered background |
+| Dark gradient heroes | Default "premium" look | Light or dark chosen for the use case, with real content |
+| Cream / off-white background by default | The current "tasteful" default | Fine when it's the brand; otherwise choose a tinted neutral on purpose |
+| Monet / Renaissance paintings as backgrounds | A trend reused as filler | Use only when the brand is about it |
+| Coloured left-border callouts | A markdown-admonition look used as decoration | Plain text, a heading, or a full tinted block |
+| Liquid glass / glassmorphism everywhere | Trend-chasing; often hurts contrast | Solid surfaces; glass only with a reason (privacy glass over a password field has one) |
+| Dithering, ASCII over video, pixel loaders | 2026's trends, now tells | Use only if the brand is retro/technical, and then commit to it |
+| Low-contrast grey text | Looks "clean" but fails WCAG | Body text ≥ 4.5:1; secondary text still readable |
+| Solid hex borders | Look heavy on coloured surfaces | Alpha borders: `rgb(0 0 0 / 0.12)` |
+
+## Icons and decoration
+
+| Tell | Why | Do instead |
+|---|---|---|
+| Sparkle icons ✨ for anything "AI" | The universal AI shorthand | Describe what it does; an icon only if it aids scanning |
+| Pulsing green "live" dots | Fake activity | Show status only when it's real and changing |
+| Arrows on every button (→) | Arrows imply navigation; on every button they mean nothing | Arrow only on links that go somewhere |
+| Emoji in UI copy ("Welcome back! 👋") | Casual filler | Plain, specific copy |
+| Mixed icon sets / stroke weights | Looks assembled | One set; match stroke width to the adjacent text weight |
+| Disco or 3D-chrome logos, squircles for everything | Trend decoration | The brand's real mark |
+| Embellishments (stars, swooshes, underlines drawn under keywords) | Decoration covering for weak copy | Remove; fix the copy |
+
+## Copy
+
+| Tell | Why | Do instead |
+|---|---|---|
+| The words "quiet", "real", "seamless", "effortless", "elevate", "unlock" | Model favourites | Concrete verbs and nouns from the product |
+| Two-word sentences. Like this. For drama. | A rhythm tic | Normal sentences |
+| "It's not X, it's Y" reveals; "No X. No Y. No Z." lists | Recognisable AI cadence | Say what it is |
+| Vague headlines ("The future of work") | Says nothing | Specific promise: "Done by morning." / "More muscle by April" |
+| Made-up stats and testimonials | Erodes trust when spotted | Real numbers with a source, or leave it out |
+
+## Behaviour
+
+| Tell | Do instead |
+|---|---|
+| Spinner that never ends / blank screen on error | Say what happened and offer a retry |
+| Validation on every keystroke from the first character | Validate on blur or submit; once a field has errored, re-check live |
+| Layout jumps while loading | Reserve space: skeletons, `aspect-ratio`, fixed heights |
+| Generic success ("Success!") | A success state from the product (a boarding pass for a flight app) |
+| Bouncy, slow animations everywhere | Fast, purposeful motion (see motion.md) |

@@ -1,0 +1,54 @@
+# Motion
+
+Motion exists to give feedback, show where something came from, and connect states. Motion that only decorates (scroll fade-ins, marquees, pulsing dots) is slop.
+
+## Defaults
+
+| What | Rule |
+|---|---|
+| Entering | ease-out; start from scale 0.95–0.97 + opacity 0, **never scale 0** |
+| Moving on screen | ease-in-out |
+| Ease-in | never for UI (it feels sluggish at the start) |
+| Duration | UI under 300 ms; dropdowns and popovers 150–250 ms; a 180 ms select feels faster than a 400 ms one |
+| Exits | about 20% shorter than the entrance |
+| Press | `scale: 0.97` on `:active`, `transition: scale 150ms ease-out` |
+| Hover lift | scale 1.02 over ~150 ms, not 1.05 over 300 ms |
+| Curves | custom, e.g. `cubic-bezier(0.645, 0.045, 0.355, 1)` for moves; strong ease-out like `cubic-bezier(0.23, 1, 0.32, 1)` for entrances |
+| Bounce | none on everyday UI; overshoot only for celebration moments |
+
+## Rules
+
+- **Origin-aware:** popovers, menus and sheets grow from their trigger (set `transform-origin`; Radix and Base UI expose a CSS variable). Exit back to the trigger.
+- **Tooltips:** delay the first; once one is open, show the next instantly with no animation.
+- **Lists:** stagger children ~30 ms (Motion: `stagger(0.03)`–`stagger(0.07)`) instead of animating the group as one block.
+- **Swaps:** overlap the old and new states; `AnimatePresence mode="popLayout"` so the new element takes its place right away. Reuse the same `layoutId` for shared elements.
+- **Icon swaps and crossfades:** add 2–4 px of `filter: blur()` to the outgoing element.
+- **Steppers:** slide the next step in from the direction of travel.
+- **Numbers:** roll digits like an odometer; animate only the digit that changed; tabular figures.
+- **Travelling objects** (add-to-cart, drag to folder): move on an arc; at the peak, scale up to ~1.3 and grow the shadow.
+- **Toggles and sliders:** stretch the moving knob ~12% in the direction of travel.
+- **Success:** a short pulse to confirm, then settle.
+- **Reveals:** masks (clip-path) for reveals and colour changes, not opacity fades of whole sections.
+- **Drags and flicks:** while held, follow the finger 1:1 (no tween). On release, hand off to a spring that keeps the release velocity (`animate(y, 0, { type: "spring", duration: 0.5, bounce: 0, velocity })`). Past bounds, rubber-band.
+- **Accordions:** `:root { interpolate-size: allow-keywords }` so `height: auto` animates.
+- **Wrong input:** shake (translateX 0, −10, 10, −6, 6, −3, 0 px over 360 ms) as well as turning red.
+
+## Performance
+
+- Animate `transform` and `opacity` only, never `top`/`left`/`width`.
+- `will-change: transform` on elements that stutter.
+- Turn transitions off during theme switches (`.theme-switching * { transition: none !important }`).
+
+## Skip motion entirely
+
+- On things used all day (no hover animation on a list someone scans 200 times a day).
+- On anything the arrow keys move.
+- When `prefers-reduced-motion: reduce` / Reduce Motion is on: swap movement for fades or nothing.
+- On touch screens, put hover effects inside `@media (hover: hover) and (pointer: fine)`.
+- To fix hover flicker, move a child on hover, not the hovered element itself.
+
+## Vocabulary (so you can ask for an effect by name)
+
+Zoom through · pop-in · liquid transition · count-up · particles · mask transition · kinetic typography · shape morph · parallax · glitch · burst · shape transition · typewriter · motion trail · flip · liquid motion · line draw · overshoot · light sweep · impact shake.
+
+These belong in brand moments (a hero, a launch page, a success screen), not in everyday controls.
