@@ -23,6 +23,8 @@ Mobile slop is usually web slop pasted into a phone: a gradient background, a ce
 - **Login:** a single clear CTA; passkeys / Sign in with Apple / Google as secondary; correct content types so the OS fills them (`textContentType="emailAddress"`, `"password"`, `"newPassword"`; Android `autoComplete="email"`, `"password"`).
 - **OTP / verification codes:** say where the code went ("Sent to +1 (415) 555‑0132"); large tabular digits; **autofill from SMS** (`textContentType="oneTimeCode"` on iOS, `autoComplete="sms-otp"` on Android; `autocomplete="one-time-code"` on web); **auto-submit when the last digit lands**, so there is no "Verify" button; a wrong code shakes the field (translateX 0, −10, 10, −6, 6, −3, 0 over ~360 ms) plus haptic and a red state; success shows a check mark, then moves on.
 - **Passwords:** a strength outline that closes into a full shape when strong (no "weak/strong" label needed); a monospace reveal so each dot morphs into its letter; catch common passwords inline; suggested passwords chunked into small groups.
+- **Defaults from what the phone knows** (Tesler's law, recognition over recall): now for date/time, the last spot or item used, recents as chips above a search field, location for "nearby". The user confirms instead of typing.
+- **Ask for the minimum at sign-up**; profile questions later, when they unlock something.
 - Validation: reward early (progress appears as soon as you type), punish late (errors wait until you've finished the field).
 
 ## Lists, loading and state
@@ -32,6 +34,8 @@ Mobile slop is usually web slop pasted into a phone: a gradient background, a ce
 - Pull to refresh with a spring; never block the whole screen to refresh.
 - Empty states say what will appear and give the action that fills them.
 - Errors: what happened + retry, inline where it happened.
+- **Success is a screen, not an `Alert`** (peak-end rule): show the thing that was made (the saved session with its numbers and photos, the booking, the receipt) with a success haptic and the next action. System alerts are for destructive confirmations only.
+- First run: no coach-mark tour. Teach in the empty state, next to the control ("Tap + to log your first session").
 
 ## Motion on mobile
 

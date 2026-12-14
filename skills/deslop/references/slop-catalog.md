@@ -18,6 +18,14 @@ One tell on its own is fine. Three or more on one screen and the screen reads as
 | Redundant labels ("Email" label + "Enter your email" placeholder + helper text saying the same) | Noise | Say it once |
 | Filler badges ("New", "Beta", "AI-powered", "✓ Free forever") | Badge spam dilutes the one badge that matters | Delete them unless they change a decision |
 | Several equal-weight CTAs | Hick's law: more choices, slower decisions | One primary button; demote the rest to links or a secondary style |
+| Pricing row of 4–5 identical plan cards | Choice overload; nothing says which to pick | Three plans at most, one marked recommended with the accent; the rest as a line or "Compare all plans" (ux-laws.md) |
+| Sign-up that asks everything up front (country, phone, skill level, newsletter) | The model fills every field the brief mentions; Tesler's law says the app should carry that | Account first (email + password or one tap); infer country/time zone; ask profile questions later, in context |
+| Coach-mark tour on first launch ("Step 1 of 5") | Nobody reads it (paradox of the active user) | An empty state with an inline hint at the point of need |
+| Legend under a chart | Forces back-and-forth (cognitive load) | Label each line or bar directly |
+| 3D or exploded pie charts | Hard to read (Prägnanz) | Flat donut or bar chart |
+| Buttons of equal rank in different styles | Breaks the law of similarity: they look like they do different things | One style per rank |
+| Stray alignment edges | One element indented differently from everything else looks off | Few shared edges; hang quote marks and bullets |
+| Leftover framework `<title>` ("Create Next App", "Vite + React") and no OG image | Shows up in search results and every shared link | Real title, description, OG image, favicon |
 
 ## Type
 
@@ -46,6 +54,12 @@ One tell on its own is fine. Three or more on one screen and the screen reads as
 | Dithering, ASCII over video, pixel loaders | 2026's trends, now tells | Use only if the brand is retro/technical, and then commit to it |
 | Low-contrast grey text | Looks "clean" but fails WCAG | Body text ≥ 4.5:1; secondary text still readable |
 | Solid hex borders | Look heavy on coloured surfaces | Alpha borders: `rgb(0 0 0 / 0.12)` |
+| Mixed greys (cool grey borders on a warm surface) | Default Tailwind greys pasted onto a chosen palette | All neutrals tinted to one hue |
+| Grey shadows on coloured surfaces | Look dirty | Shadow in a darker shade of the surface hue |
+| Straight linear fades over images | Leave a hard line where the fade ends | Eased gradient (many stops along an ease curve) |
+| Accent colour on everything (headings, icons, badges, links, CTA) | Nothing stands out (Von Restorff) | Accent only on the primary action and the one thing being sold |
+| Urgency or errors shown only in red | Invisible to colour-blind users | Words ("Overdue") or an icon as well as colour |
+| Thin (100–300 weight) text at small sizes | Vanishes | Regular weight under ~16 px |
 
 ## Icons and decoration
 

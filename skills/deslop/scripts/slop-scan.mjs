@@ -41,7 +41,10 @@ const TELLS = [
   { id: "huge-hover", what: "Oversized hover scale", re: /hover:scale-(105|110|125)\b|:hover[^{]*\{[^}]*scale\(1\.(0[5-9]|[1-9])/i, fix: "scale 1.02 over ~150ms" },
   { id: "scale-zero", what: "Entrance from scale 0", re: /initial=\{\{[^}]*scale:\s*0[,\s}]|from\s*\{[^}]*scale\(0\)/i, fix: "Start at scale 0.95–0.97 with opacity 0" },
   { id: "ease-in", what: "ease-in on UI transition", re: /(transition|animation)[^;{}]*\bease-in\b(?!-out)|ease:\s*["']easeIn["']/i, fix: "ease-out to enter, ease-in-out to move" },
-  { id: "vh-100", what: "100vh (breaks on mobile Safari)", re: /\b100vh\b|\bh-screen\b|min-h-screen\b/, fix: "Use 100dvh / h-dvh" },
+  { id: "vh-100", what: "100vh (breaks on mobile Safari)", re: /\b100vh\b|\bh-screen\b|min-h-screen\b/, fix: "Use 100svh / h-svh for full-screen sections (100dvh only for app shells)" },
+  { id: "default-title", what: "Leftover framework page title", re: /<title>\s*(Create Next App|Vite \+ (React|Vue|Svelte|TS)|React App|Svelte ?Kit App|Nuxt App)\s*<\/title>|title:\s*["'](Create Next App|Vite \+ React)["']/i, fix: "Real title, description and OG image" },
+  { id: "alert-success", what: "Success shown with alert()/Alert", re: /\balert\(\s*["'`][^"'`]*(success|saved|done|thank|created|welcome)|Alert\.alert\([^)]{0,40}?(success|saved|done|thank|created|welcome)/i, fix: "A success screen showing what was made + next action (peak-end)" },
+  { id: "no-focus", what: "Focus outline removed", re: /(:focus(?![-\w])|^\s*\*)[^{}]*\{[^}]*outline:\s*(none|0)\s*[;}](?![^}]*box-shadow)|\bfocus:outline-none\b(?![^"'`]*focus(-visible)?:ring)/i, fix: "Keep a visible :focus-visible ring" },
 ];
 
 const args = process.argv.slice(2);

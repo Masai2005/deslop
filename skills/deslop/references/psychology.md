@@ -4,28 +4,7 @@ Each technique needs an answer to "why on this screen?". Name it in your summary
 
 ## Laws of UX (layout and flow)
 
-| Principle | Apply as |
-|---|---|
-| Visual hierarchy | The most important thing is the biggest thing on the page |
-| Hick's law | Fewer choices: one button and three links beats two buttons and four links |
-| Fitts's law | Big, close targets for frequent actions; full-width drag areas |
-| Von Restorff effect | Only one thing looks different (the accent), so it's the one people remember |
-| Law of proximity / common region / uniform connectedness | Group by spacing, a shared background, or a connecting line; not by boxes everywhere |
-| Law of similarity | Things that look alike must work alike |
-| Prägnanz | Simple shapes read fastest |
-| Serial position effect | Put the key items first and last |
-| Progressive disclosure | Essentials first; advanced options on request |
-| Recognition over recall | Offer choices to tap instead of a blank field |
-| Tesler's law | The app carries unavoidable complexity, not the user |
-| Paradox of the active user | Nobody reads the manual; teach in context |
-| Cognitive load | Cut anything that costs effort without helping |
-| Default effect | Most people keep what's pre-selected; pick defaults for the user's benefit |
-| Aesthetic-usability effect | Carefully made things are trusted to work better |
-| Goal-gradient effect | Show how close the finish is (progress lights instead of a spinner) |
-| Zeigarnik effect | Unfinished things stick: reveal partially to invite more interaction |
-| Peak-end rule | Design the best moment and the last moment deliberately |
-| Parkinson's law | Make tasks quicker than people expect |
-| Occam's razor / Pareto | Fewer parts; the 20% of features used 80% of the time get the space |
+The laws (Hick, Fitts, Jakob, Tesler, Von Restorff, proximity, peak-end and the rest), what each one catches, and the flow audit to run on every screen are in [ux-laws.md](ux-laws.md).
 
 ## Interaction psychology
 

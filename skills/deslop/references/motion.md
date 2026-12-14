@@ -51,4 +51,6 @@ Motion exists to give feedback, show where something came from, and connect stat
 
 Zoom through · pop-in · liquid transition · count-up · particles · mask transition · kinetic typography · shape morph · parallax · glitch · burst · shape transition · typewriter · motion trail · flip · liquid motion · line draw · overshoot · light sweep · impact shake.
 
+High-craft transitions models skip unless asked: 3D tilt · number pop-in with staggered digits · text state swaps (Publish → Publishing → Published) · confetti burst · gooey "+" reveal (actions stretch out of the button like liquid) · icon swap with blur · success check that draws itself · avatar group hover (neighbours lift too) · card stack hover with a spring overshoot · input clear with a dissolve · skeleton loader that reveals into content · text reveal with a soft shadow under each word · shimmer text for "thinking" states · dropdown that grows from its button and morphs between menus · toast open/close · like button with scattered particles · edge glow on focus · blurred cross-fade between states.
+
 These belong in brand moments (a hero, a launch page, a success screen), not in everyday controls.

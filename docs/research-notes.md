@@ -70,3 +70,38 @@ Swiss = big sans title, everything on a grid, a B&W photo, ONE loud colour. Neo 
 laws of UX (DgDL0qsR_uD), retention psychology (DgK53zbSRlh), App Store screenshot psychology (Df7myiLxnbm Strava, Df5A5Bbxpr8 Duolingo),
 password field techniques (Dfm33XyhRN3), AI chat polish techniques (DffBKUZhy6B), design terms (Dfh24cUh4KF), age picker (DfPruJSxggG),
 UNSLOP astronaut page (DgS9yN3SEMA).
+
+## Second pass (read on 2026-12-14): Laws of UX and newer posts
+
+### DgDL0qsR_uD: "20 Design Laws to Give Claude", read frame by frame
+Each law is shown as a before/after UI card. The full table is in `skills/deslop/references/ux-laws.md`.
+Examples: Von Restorff → the Pro plan filled with the accent; Tesler → time zone, language and currency detected instead of a dropdown;
+Serial position → "Upgrade" moved to the end of the menu; Pareto → Crop and Filter (44%, 36% of use) made big and the rest a small row;
+Occam → the hero stripped of pill, gradient, ticks, second CTA and avatars; Paradox of the active user → the "Quick tour" overlay replaced by
+"Tap + to add a task" in the empty state; Cognitive load → line labels instead of a legend; Parkinson → OTP autofill;
+Default effect → Standard shipping pre-selected so Continue is active; Peak-end → an animated check when the payment completes.
+Laws definitions cross-checked against lawsofux.com (all 30 laws).
+
+### Dg2mDu4Rx75: "17 Design Polish Tips to Give Claude (before you publish)"
+1 Fewer alignment lines (one stray edge looks off) · 2 Meta tags + preview image (no "Create Next App" title) · 3 Motion at 24+ fps (60 ideally) ·
+4 All shades the same hue (mixed greys are an AI tell) · 5 Buttons on one line (long labels wrap on small phones) · 6 Eased gradients (straight fades leave a hard line) ·
+7 Slashed zeros in codes · 8 Fade overlaps as a group · 9 Highlights stick out (the active row doesn't jump sideways) · 10 Use the design system (keep the meaning, change the shade) ·
+11 Keep the focus ring · 12 Nothing scrolls sideways (long URLs wrap) · 13 No thin small text · 14 Urgency in words (not only red) ·
+15 Full screens in svh (hiding the address bar moves nothing; dvh does) · 16 Tint shadows on colour · 17 Hang the quote marks.
+
+### Dg0WMxQxsHx: "20 High Craft Transitions AI Won't Do Unless You Ask" (IB: Jakub Antalik)
+3D tilt, number pop-in (staggered digits), text state swaps, confetti burst, gooey plus reveal (liquid stretch), icon swap, success check,
+avatar group hover (neighbours lift too), card stack hover (spring overshoot), input clear with dissolve, skeleton loader and reveal,
+text reveal (shadow under each word), shimmer text, organic shimmer, dropdown menu morph (grows from the button), toast open/close, like button (scattered particles).
+
+### DgnSFKdxbBO: landing-page hero effects (IB: shaders.paper.design, canvasui.dev)
+Effects layered one at a time, each from the product's world: "Harmattan" (grainy sand gradient, the figure breaking out of the frame);
+"One stroke. No undo." (3D paper bend, brush stroke drawing); "Nine tenths unseen." (3D parallax, god rays, the whole iceberg revealed on scroll).
+
+### Dgs1esqSXBx: "What would you rate your paywall out of 10?"
+Same ladder as the paywall notes in mobile.md: outcome headline with a date, look-cheap framing, comparison table, reviews ("270% more likely to sell",
+Spiegel Research Center), FAQ, trial reminder, and the accent only on the CTA.
+
+### Dgxg02jRa5X: the hamburger icon's history
+Xerox Star (1981): the menu button held the "less frequently used, miscellaneous commands", and buttons that didn't fit a narrow window.
+Lesson: on desktop, show primary navigation; the menu is for overflow.
