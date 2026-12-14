@@ -1,7 +1,7 @@
 {
   "name": "deslop",
   "description": "Find and remove AI-slop patterns in web and mobile UI, and build to a clear standard of great design (layout, type, colour, motion, mobile, psychology).",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "license": "MIT",
   "keywords": [
     "design",

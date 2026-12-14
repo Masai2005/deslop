@@ -33,6 +33,12 @@ Rules: one family (or one display + one text face) per product. Mono only for co
 5. **Less is more.** If the accent appears in more than two or three places on a screen, it stops working (Von Restorff: the one thing that's different is the one people remember).
 6. **Don't pick an accent just because you like it.** It must fit the base colours and the subject.
 
+**The recipe in one line:** two tinted neutrals (one light, one dark, both leaning toward the subject's hue) + one saturated accent taken from the subject, used on one or two elements only (usually the primary button and the thing being sold). The two neutrals alone look grey and unfinished; the accent is what makes the palette.
+- Greek hotel: whitewash + olive → bougainvillea pink on the flowers and the booking button.
+- Matcha shop: rice white + deep plum → matcha green.
+- Bakery: butter yellow + chocolate → cobalt.
+- If a third neutral, a second accent or a "success green" is fighting the accent for attention, remove it.
+
 Examples that work:
 - Crepe paper (bg) + deep teal + hibiscus pink accent → a jazz night poster.
 - Bone + iron brown + clay → ceramics studio "Fired twice".
