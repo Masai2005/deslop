@@ -25,6 +25,17 @@ One tell on its own is fine. Three or more on one screen and the screen reads as
 | 3D or exploded pie charts | Hard to read (Prägnanz) | Flat donut or bar chart |
 | Buttons of equal rank in different styles | Breaks the law of similarity: they look like they do different things | One style per rank |
 | Stray alignment edges | One element indented differently from everything else looks off | Few shared edges; hang quote marks and bullets |
+| Every text line centred in a card or sidebar | Each centred line adds two ragged edges (anchor points) | Left-align to one edge; centre one short line at most (components.md) |
+| A row of identical filled buttons; list icons drawn like buttons | Nothing is primary | One filled; the rest tinted, outlined, ghost or behind "More"; logos or avatars in list rows |
+| A dropdown for a handful of options, or for multi-select | "AI design's calling card" (Memorisely) | Radios, radio cards, segmented control or chips; a dropdown only for long or unknown lists |
+| A grid of 8–12 equal category icons on a home screen | Hick's law | 3–4 most-used plus "More"; search at the top |
+| "Are you sure?" dialog with Yes / No | Doesn't say what will happen | "Delete folder?", a one-line consequence, then "Cancel" / "Delete" |
+| A raised circular "+" in the middle of the tab bar | Covers content, has no label, means different things per screen | Destinations only; Create as an ordinary labelled tab; actions in the screens |
+| A centred desktop modal on a phone | Tiny targets out of thumb reach | Bottom sheet with full-width fields and a pinned full-width button |
+| Price card with features first, the price and a full-width CTA at the bottom, big filled check circles | Hides the decision | Name, one-liner, price, CTA, then "Everything in X, plus" with small ticks; one filled CTA across the row |
+| Browse card with a three-line blurb and a "Book now" button | Prose where facts should be | Title + rating, one grey line, price; the whole card is the target |
+| Every stat the same size | No hero, so no hierarchy | One primary number, units smaller, the rest small with muted labels |
+| Mobile screen designed to exactly one phone height | Content crammed to fit, CTA floating mid-screen | Design the full scroll; pin the CTA to the bottom |
 | Leftover framework `<title>` ("Create Next App", "Vite + React") and no OG image | Shows up in search results and every shared link | Real title, description, OG image, favicon |
 
 ## Type
@@ -52,6 +63,12 @@ One tell on its own is fine. Three or more on one screen and the screen reads as
 | Coloured left-border callouts | A markdown-admonition look used as decoration | Plain text, a heading, or a full tinted block |
 | Liquid glass / glassmorphism everywhere | Trend-chasing; often hurts contrast | Solid surfaces; glass only with a reason (privacy glass over a password field has one) |
 | Dithering, ASCII over video, pixel loaders | 2026's trends, now tells | Use only if the brand is retro/technical, and then commit to it |
+| Brand colour used as the button fill when the label fails 4.5:1 (white on orange) | Brand ≠ action | Darken the brand for actions, or use a separate action colour (orange brand, blue buttons) |
+| Red brand on every primary button | Every action reads as "delete" | A dark neutral primary; red only for small accents and real danger |
+| Rainbow category chips, a different colour per nav icon or field group | Seven colours, seven competing signals | Neutral chrome, one accent; let photos and key numbers carry colour |
+| Pastel, washed-out primary button | Looks disabled | A saturated fill that passes contrast, or remove the button |
+| Hex values and appearance-named tokens in components (`#1A1A1A`, `blue-500`) | Drift: each screen invents its own grey | Semantic tokens named by job (design-system.md) |
+| Two-hue gradient with a grey middle | Stops picked by eye | Fixed hue; vary saturation and lightness across 3 stops |
 | Low-contrast grey text | Looks "clean" but fails WCAG | Body text ≥ 4.5:1; secondary text still readable |
 | Solid hex borders | Look heavy on coloured surfaces | Alpha borders: `rgb(0 0 0 / 0.12)` |
 | Mixed greys (cool grey borders on a warm surface) | Default Tailwind greys pasted onto a chosen palette | All neutrals tinted to one hue |
@@ -70,6 +87,8 @@ One tell on its own is fine. Three or more on one screen and the screen reads as
 | Arrows on every button (→) | Arrows imply navigation; on every button they mean nothing | Arrow only on links that go somewhere |
 | Emoji in UI copy ("Welcome back! 👋") | Casual filler | Plain, specific copy |
 | Mixed icon sets / stroke weights | Looks assembled | One set; match stroke width to the adjacent text weight |
+| Hand-drawn or AI-drawn SVG icons; icon sizes unrelated to the text (24 px icon beside 14 px text) | Off-grid and inconsistent | One library; the icon box equals the text's line height (14/20 text → 20 px) |
+| Same radius on a card and the image inside it | Pinched, uneven corners | Outer = inner + padding |
 | Disco or 3D-chrome logos, squircles for everything | Trend decoration | The brand's real mark |
 | Embellishments (stars, swooshes, underlines drawn under keywords) | Decoration covering for weak copy | Remove; fix the copy |
 
@@ -90,5 +109,7 @@ One tell on its own is fine. Three or more on one screen and the screen reads as
 | Spinner that never ends / blank screen on error | Say what happened and offer a retry |
 | Validation on every keystroke from the first character | Validate on blur or submit; once a field has errored, re-check live |
 | Layout jumps while loading | Reserve space: skeletons, `aspect-ratio`, fixed heights |
+| Button with only a default state; no focus ring, no loading | Default, hover, focus, pressed, disabled, loading |
+| Login card with Sign in, Sign up and Forgot password as three equal buttons | Email-first "Log in or sign up" with one Continue; social first, then "or" |
 | Generic success ("Success!") | A success state from the product (a boarding pass for a flight app) |
 | Bouncy, slow animations everywhere | Fast, purposeful motion (see motion.md) |
