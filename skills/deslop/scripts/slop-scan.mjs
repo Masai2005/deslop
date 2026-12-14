@@ -2,6 +2,7 @@
 // slop-scan: finds the mechanical AI-slop tells in a UI codebase.
 // Usage: node slop-scan.mjs [path ...] [--json] [--strict]
 //   --json    machine-readable output
+//   --md      markdown table for a report (references/report.md)
 //   --strict  exit 1 when any file has 3+ distinct tells (for CI)
 // No dependencies. Judgment calls (hierarchy, copy quality) still need a human or agent read.
 
@@ -54,6 +55,7 @@ const TELLS = [
 
 const args = process.argv.slice(2);
 const json = args.includes("--json");
+const md = args.includes("--md");
 const strict = args.includes("--strict");
 const roots = args.filter((a) => !a.startsWith("--"));
 if (roots.length === 0) roots.push(".");
@@ -86,7 +88,8 @@ for (const file of files) {
     if (lineHits.length === 0 && t.re.test(text) && t.id === "scroll-reveal") lineHits.push(0);
     if (lineHits.length) hits.push({ id: t.id, what: t.what, fix: t.fix, lines: lineHits.slice(0, 5) });
   }
-  if (hits.length) results.push({ file: relative(process.cwd(), file) || file, distinct: hits.length, hits });
+  const rel = relative(process.cwd(), file);
+  if (hits.length) results.push({ file: rel && !rel.startsWith("..") ? rel : file, distinct: hits.length, hits });
 }
 
 results.sort((a, b) => b.distinct - a.distinct);
@@ -94,6 +97,20 @@ const stacked = results.filter((r) => r.distinct >= 3);
 
 if (json) {
   console.log(JSON.stringify({ scanned: files.length, flagged: results.length, stacked: stacked.length, results }, null, 2));
+} else if (md) {
+  const cell = (x) => String(x).replace(/\|/g, "\\|");
+  console.log(`**slop-scan:** ${files.length} files scanned, ${results.length} with tells, ${stacked.length} with 3+ distinct tells (reads as AI).\n`);
+  if (!results.length) {
+    console.log("No mechanical tells found. Hierarchy, copy, imagery and flow still need a read by eye.");
+  } else {
+    console.log("| File | Lines | Tell | Fix |\n|---|---|---|---|");
+    for (const r of results) {
+      for (const h of r.hits) {
+        const where = h.lines[0] === 0 ? "multi-line" : h.lines.join(", ");
+        console.log(`| \`${cell(r.file)}\`${r.distinct >= 3 ? " **(3+)**" : ""} | ${where} | ${cell(h.what)} (\`${h.id}\`) | ${cell(h.fix)} |`);
+      }
+    }
+  }
 } else {
   console.log(`slop-scan: ${files.length} files scanned, ${results.length} with tells, ${stacked.length} with 3+ (stacked = reads as AI)\n`);
   for (const r of results) {

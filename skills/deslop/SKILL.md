@@ -1,6 +1,6 @@
 ---
 name: deslop
-description: Use when building, restyling, reviewing or polishing any web page, landing page, dashboard, form, pricing page, or mobile app screen (iOS, Android, React Native, Flutter, SwiftUI), and whenever a UI looks generic, templated, "vibe-coded" or AI-generated, feels confusing or unintuitive, or the user says slop, unslop, de-slop, "make it look designed", "make it intuitive", laws of UX, or asks for a login, sign-up, onboarding, OTP, paywall or App Store screenshots.
+description: Use when building, restyling, reviewing or polishing any web page, landing page, dashboard, form, pricing page, or mobile app screen (iOS, Android, React Native, Flutter, SwiftUI), and whenever a UI looks generic, templated, "vibe-coded" or AI-generated, feels confusing or unintuitive, or the user says slop, unslop, de-slop, "make it look designed", "make it intuitive", laws of UX, or asks for a login, sign-up, onboarding, OTP, paywall or App Store screenshots. Also use when starting a new app or project and choosing its stack, or when the user asks for a UI audit, design review or report of what to improve.
 ---
 
 # Deslop
@@ -13,6 +13,7 @@ Looking designed is half of it. The other half is feeling obvious: people predic
 
 ## Workflow
 
+0. **Interview first.** If the project has no `.deslop/brief.md`, run the intake in [references/intake.md](references/intake.md) before anything else. Ask one question at a time; each option gets a plain explanation, with the recommended one first and the reason. For a new project, also ask about the tech stack. Save the answers to the brief. Skip only when the user says so, and then list the defaults you assumed.
 1. **Name the product's world before touching pixels.** Write one line: who uses it, where they are, and what they hold or see (e.g. a flight tracker → the sky through a plane window). Every colour, image and headline should come from this line.
 2. **Scan for slop.** Run `node scripts/slop-scan.mjs <dir>` (path relative to this skill's folder) for the mechanical tells. A clean scan is not a pass: it can't judge hierarchy, imagery or most copy. Then read the screen against the catalogue in [references/slop-catalog.md](references/slop-catalog.md). Count the hits. Three or more on one screen means rework it; don't patch it.
 3. **Strip.** Delete filler badges, eyebrows, sparkles, decorative cards, invented stats, extra CTAs and redundant labels before you add anything.
@@ -21,6 +22,7 @@ Looking designed is half of it. The other half is feeling obvious: people predic
 6. **Build each component from its recipe** in [references/components.md](references/components.md): buttons (size ladder, emphasis ladder, six states), cards, lists, forms and pickers, dialogs and sheets, navigation, empty states, dark mode. **Build to the platform rules:** web → [references/web.md](references/web.md); mobile → [references/mobile.md](references/mobile.md). Motion for both → [references/motion.md](references/motion.md).
 7. **Apply the psychology on purpose.** Each technique needs a reason on this screen ([references/psychology.md](references/psychology.md)). Paywalls and store screenshots have recipes there.
 8. **Check against the worked examples** in [references/before-after.md](references/before-after.md) (login, OTP, like button, landing page, paywall), run the polish pass at the end of [references/web.md](references/web.md), then re-run the scan.
+9. **Report.** For an audit or review, and at the end of every deslop pass, write `.deslop/report.md` following [references/report.md](references/report.md): a verdict, then fixes ranked Fix first / Should / Could, each with file and line, why, the concrete fix, and what you didn't check. Use `node scripts/slop-scan.mjs <dir> --md` for its scanner table.
 
 ## The ten tells that matter most
 
@@ -75,6 +77,8 @@ The full catalogue (50+ tells, each with its fix) is in [references/slop-catalog
 
 ## Common mistakes
 
+- Starting to build before you know the product, or asking five questions in one message with no options. Run the intake one question at a time.
+- A report that says "improve hierarchy". Every finding needs a place, a reason and a fix concrete enough to do.
 - Treating the catalogue as a ban list and then reaching for the *next* trend (liquid glass, ASCII, dithering). The test is "does this come from the product?", not "is it on the list?".
 - Removing slop but leaving the screen empty. Replace generic decoration with the real product: screenshots, data, photos, the actual flow.
 - Adding psychology tricks without a reason. Each one should answer "why here?"

@@ -6,6 +6,8 @@ A skill for coding agents (Claude Code, Codex, Copilot CLI, Gemini CLI) that fin
 
 It covers:
 
+- **Intake interview:** before the first build or review, it asks about your product, users, platform, brand and constraints, one question at a time. On a new project it also asks about the stack (framework, styling, components, mobile, icons, motion, fonts). Every option comes with a plain explanation, and the recommended one comes first with its reason. Answers are saved to `.deslop/brief.md`, so it never asks twice.
+- **Slop report:** on request, and after every pass, it writes `.deslop/report.md`. The report has a verdict, then fixes ranked Fix first / Should / Could, each with file and line, why it reads as AI, and the exact fix. It also lists what's already good and what wasn't checked. `slop-scan --md` adds the scanner table.
 - **Slop catalogue:** 50+ tells (purple gradients, a cream background with Instrument Serif, pills above headlines, three icon cards, sparkles, pulsing dots, made-up stats, "seamless", scroll fade-ins…), each paired with what to do instead.
 - **Web:** landing-page structure, layout, type, OKLCH colour, forms, errors, accessibility.
 - **Mobile:** thumb-zone CTAs, native sheets, haptics, springs, OTP autofill and auto-submit, password fields, skeletons, a 0→10 paywall ladder, App Store screenshots.
@@ -63,13 +65,15 @@ Pick one method; installing more than one gives Claude duplicate copies of the s
 
 The skill loads by itself when you ask an agent to build, restyle or review UI, or say "this looks AI-made", "unslop this" or "de-slop". You can also name it: *"use the deslop skill on src/app"*.
 
+On the first run in a project it interviews you, unless you say "skip the questions". Ask *"audit this UI and give me a report"* to get `.deslop/report.md`.
+
 Run the scanner directly:
 
 ```bash
 npx github:Masai2005/deslop scan ./src
 ```
 
-`--json` gives machine-readable output. `--strict` exits 1 when any file stacks 3+ tells, which is useful in CI.
+`--md` prints a markdown table for a report, `--json` gives machine-readable output, and `--strict` exits 1 when any file stacks 3+ tells, which is useful in CI.
 
 The scanner only catches mechanical tells. Hierarchy, copy and imagery still need the skill's judgment pass.
 
@@ -95,6 +99,13 @@ A third test targeted the design system: an invoicing app with a bright yellow b
 - built three layers of tokens, from primitives to names by job (`--color-bg-fill-primary-default`), on a 4 px scale;
 - kept the yellow as a fill with dark text (about 11:1) and split the brand and action tokens;
 - gave the mobile home one filled action and two tonal ones, with five equal labelled tabs and no raised "+".
+
+A fourth test covered the interview and the report.
+- **New project:** for a habit-tracker app, the earlier version asked three questions in one message and lumped the stack into one line ("React, Next.js, plain HTML?"). With the intake added, it:
+  - asked one question at a time, giving every option a plain explanation and the recommended one with a reason tied to earlier answers ("Expo, because you know React and want a web dashboard later");
+  - asked each stack choice on its own;
+  - saved the answers to `.deslop/brief.md`.
+- **Audit:** with the report added, every finding has a file and line, and they're ranked Fix first / Should / Could. The report is saved in the project and lists what it couldn't check.
 
 ## Credit
 
