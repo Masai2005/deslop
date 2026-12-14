@@ -11,7 +11,9 @@ It covers:
 - **Mobile:** thumb-zone CTAs, native sheets, haptics, springs, OTP autofill and auto-submit, password fields, skeletons, a 0→10 paywall ladder, App Store screenshots.
 - **Motion:** easing, durations, origin-aware popovers, staggering, odometer numbers, reduced motion.
 - **Type and colour:** fonts that don't read as AI defaults, and the 60/30/10 accent method.
-- **Psychology:** laws of UX and conversion techniques, each with an honest use. Dark patterns are excluded.
+- **Laws of UX:** all 30 laws (Hick, Fitts, Jakob, Tesler, Von Restorff, proximity, peak-end…) applied to web and mobile, a 10-question flow audit to run on every screen, and 20 before/after examples. This is what makes a design feel obvious, not just look designed.
+- **Psychology:** conversion and interaction techniques, each with an honest use. Dark patterns are excluded.
+- **Polish pass:** 17 checks to run before you publish (alignment edges, eased gradients, tinted shadows, `svh`, focus rings, OG tags…).
 - **Before → after examples:** login, OTP, like button, landing page, portfolio, paywall.
 - **`slop-scan`:** a zero-dependency Node scanner that flags the mechanical tells in HTML, CSS, JSX/TSX, Vue, Svelte, Astro, Dart, Swift and Kotlin.
 
@@ -81,9 +83,15 @@ The skill was checked the TDD way: an agent built the same landing page and Reac
 
 With the skill, the same agent named the product's world ("a kayaker in the car park at dawn") and used one free grotesk, a sea-teal base and a single buoy-orange accent on the CTA. The headline read "Know before you load the boat." It invented no stats, used no scroll animations, and built the OTP with SMS autofill, auto-submit, haptics and a shake on a wrong code. Scanner result: 0 tells. The gaps it reported (no photos, no real proof yet) are now covered in the skill.
 
+A second test targeted the Laws of UX: a surf-forecast sign-up page with five plans and eight fields, plus a React Native "log a session" screen. Without the skill, and even with the earlier version, the agent showed all five plans with equal weight and asked for every field before creating the account. Without the skill, it also confirmed the saved session in a system alert and offered no recent spots. With the Laws of UX added, it:
+- showed three plans with one marked recommended, and put Team and Enterprise on one line;
+- asked only for name, email and password up front, inferred the country from the locale, and moved the profile questions to after sign-up;
+- prefilled the spot and board from the last session, with recent spots as chips;
+- ended on a success screen showing the saved session instead of an alert.
+
 ## Credit
 
-The patterns are distilled from Charles Liu's ([@charles.unemployed](https://www.instagram.com/charles.unemployed/)) design posts, among them "20 AI Design Slop Indicators", "20 Ways to Unslop AI Designs", "20 AI Design Trends", the "Removing AI Slop" days, the accent-colour series, the animation, typography and design-rule lists, and the fonts lists. They also draw on the sources he credits: Emil Kowalski, Dan Liu, and Laws of UX. The skill rewrites everything in its own words. Post-by-post notes are in [docs/research-notes.md](docs/research-notes.md).
+The patterns are distilled from Charles Liu's ([@charles.unemployed](https://www.instagram.com/charles.unemployed/)) design posts, among them "20 AI Design Slop Indicators", "20 Ways to Unslop AI Designs", "20 AI Design Trends", the "Removing AI Slop" days, the accent-colour series, the animation, typography and design-rule lists, and the fonts lists. Newer posts add the "20 Design Laws", "17 Design Polish Tips" and "20 High Craft Transitions" videos, read frame by frame. They also draw on the sources he credits: Emil Kowalski, Dan Liu, Jakub Antalik, and [Laws of UX](https://lawsofux.com/) by Jon Yablonski. The skill rewrites everything in its own words. Post-by-post notes are in [docs/research-notes.md](docs/research-notes.md).
 
 This project is not affiliated with Charles Liu or Instagram.
 
