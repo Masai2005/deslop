@@ -60,11 +60,14 @@ The full catalogue (50+ tells, each with its fix) is in [references/slop-catalog
 
 - **One accent colour**, about 10% of the screen, on the thing you are selling or the primary action. Warm page → cool accent; cool page → warm accent. Pull it from the product or its photo.
 - **Hierarchy:** the most important thing is the biggest thing. One primary CTA per screen.
+- **Hero:** the subject (the person, the product, its name) is the largest thing on screen, not a stat or a slogan. One primary button and at most three text links (Hick's law), not two CTAs and four links.
+- **Palette:** two tinted neutrals + one saturated accent from the subject, on one or two elements only (type-and-color.md).
+- **Buttons:** side padding about twice the vertical (`12px 24px`, `8px 16px`); labels stay on one line.
 - **Nested radius:** outer radius = inner radius + padding (12 + 8 → 20).
 - **Brand colour ≠ action colour:** if the button label on the brand colour is under 4.5:1, darken it or pick a separate action colour.
 - **Numbers:** tabular figures; animate only the digits that change.
 - **Every async action** gets a loading state, an error with a retry, and a success state that fits the product.
-- **Motion:** ease-out for entering, ease-in-out for moving, never ease-in for UI; 150–250 ms; press = scale 0.97; enter from scale 0.95–0.97, never 0; exits ~20% shorter than entrances; respect reduced motion.
+- **Motion:** ease-out for entering, ease-in-out for moving, never ease-in for UI; 150–250 ms; press = scale 0.97; enter from scale 0.95–0.97, never 0; exits ~20% shorter than entrances; stagger list rows ~30 ms, cards ~70 ms; respect reduced motion.
 - **Touch targets** ≥ 44 pt (iOS) / 48 dp (Android) / 44 px (web), even when the icon is smaller (Fitts's law).
 - **Ask less, infer more:** every field the app could fill (country, time zone, date, OTP, last value) is filled; the user confirms.
 - **Full-height sections:** `100svh`, never `100vh`.

@@ -16,6 +16,8 @@ AI knows what a component looks like. It doesn't know when it's the right one, o
 
 Marketing surfaces get bigger buttons than app surfaces. On touch, keep a 44 pt / 48 dp hit area even when the visible button is smaller.
 
+**Padding:** side padding is about twice the vertical padding, so the label fills about half the button's height. A cramped `8px 8px` looks like a tag, and a tall `16px 16px` looks like a tile. On the 4 px grid: `8px 16px` (32), `12px 24px` (40 to 48 with a 16–24 px line height), or fix the height from the ladder and set side padding to half of it (40 → 20). Labels never wrap (`white-space: nowrap`). If a label won't fit on one line, shorten it, because a two-line button stops reading as a button.
+
 **Emphasis ladder:** primary (filled), secondary/tonal (tinted fill), tertiary (outline or neutral fill), ghost/text. **One filled button per view or cluster.** Everything else steps down.
 - Header pair: "Sign in" ghost + "Sign up" filled. Returning users know where to go; new users need the nudge.
 - Quick-action rows (Send, Add money, Request…): at most 4. The most important is filled, the frequent ones tonal, the rest behind "More".

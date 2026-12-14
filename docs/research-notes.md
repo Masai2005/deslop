@@ -274,3 +274,14 @@ Newest posts (2026), watched frame by frame in the first batches; their rules ar
 - **Df41C52ObY0**: — SKILL.md design rules ("Stop shipping UI that looks like it was made by AI")
 - **Dgp00priOoM**: — "Telling AI to be your designer is costing you more than hiring a designer" (photo post)
 - **Patterns**: across posts
+
+## Fourth pass: every @charles.unemployed design reel, watched (2026-12-14)
+
+All 134 captions were read. The 68 design posts were watched frame by frame, of which 63 teach design (the other 5 are off-topic). Most of what they teach was already in the skill. These four were new or only partly there:
+
+- **DgIYTG0xNrM** (20 practical tips): button padding `10px 20px`, so the label fills about half the button. Recorded as "side padding ≈ 2× vertical" on the 4 px grid, with labels that never wrap.
+- **DgNmTzKSNAB** (neutral base + one accent): two tinted neutrals plus one saturated accent from the subject (bougainvillea pink, matcha green, cobalt). The neutrals alone "look grey".
+- **DgS9yN3SEMA** (racing-driver page): the subject is the biggest element, not a stat; 2 buttons + 4 links cut to 1 button + 3 links; the accent on only two elements.
+- **Stagger** (animation tip lists): about 70 ms for groups of large items, about 30 ms for list rows.
+
+Kept as is: one list says `100dvh`, but the skill uses `100svh` for sections on purpose.

@@ -20,7 +20,7 @@ Motion exists to give feedback, show where something came from, and connect stat
 
 - **Origin-aware:** popovers, menus and sheets grow from their trigger (set `transform-origin`; Radix and Base UI expose a CSS variable). Exit back to the trigger.
 - **Tooltips:** delay the first; once one is open, show the next instantly with no animation.
-- **Lists:** stagger children ~30 ms (Motion: `stagger(0.03)`–`stagger(0.07)`) instead of animating the group as one block.
+- **Stagger instead of animating a group as one block:** ~30 ms between rows of a list (`stagger(0.03)`), ~70 ms between a few large items such as cards, tiles or pricing tiers (`stagger(0.07)`). Many small things need a short gap and a few big things need a longer one. Either way, cap the total at ~300 ms, and when a long list would go over that, stagger only the first 6–8 items.
 - **Swaps:** overlap the old and new states; `AnimatePresence mode="popLayout"` so the new element takes its place right away. Reuse the same `layoutId` for shared elements.
 - **Icon swaps and crossfades:** add 2–4 px of `filter: blur()` to the outgoing element.
 - **Steppers:** slide the next step in from the direction of travel.
