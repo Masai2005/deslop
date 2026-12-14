@@ -5,7 +5,7 @@
 //   npx github:Masai2005/deslop --agents        also ~/.agents/skills (Codex, Copilot CLI, Gemini CLI)
 //   npx github:Masai2005/deslop --project .     install into ./.claude/skills (this project only)
 //   npx github:Masai2005/deslop --uninstall     remove it (add --agents / --project to match)
-//   npx github:Masai2005/deslop scan ./src      run the slop scanner (--json, --strict)
+//   npx github:Masai2005/deslop scan ./src      run the slop scanner (--md, --json, --strict)
 
 import { cpSync, existsSync, mkdirSync, rmSync } from "node:fs";
 import { homedir } from "node:os";
@@ -21,7 +21,7 @@ const HELP = `deslop: remove AI slop from web and mobile UI
 Usage:
   npx github:Masai2005/deslop [install] [--agents] [--project DIR]
   npx github:Masai2005/deslop --uninstall [--agents] [--project DIR]
-  npx github:Masai2005/deslop scan [paths...] [--json] [--strict]
+  npx github:Masai2005/deslop scan [paths...] [--md] [--json] [--strict]
 
 Options:
   --agents         also install to ~/.agents/skills (Codex, Copilot CLI, Gemini CLI)
