@@ -58,7 +58,7 @@ The full catalogue (50+ tells, each with its fix) is in [references/slop-catalog
 
 ## Quick rules (web and mobile)
 
-- **One accent colour**, about 10% of the screen, on the thing you are selling or the primary action. Warm page → cool accent; cool page → warm accent. Pull it from the product or its photo.
+- **One accent colour**, about 10% of the screen, on the thing you are selling or the primary action. Warm page → cool accent; cool page → warm accent; or, on a one-hue page, a much brighter, more saturated version of that hue. Pull it from the product or its photo.
 - **Hierarchy:** the most important thing is the biggest thing. One primary CTA per screen.
 - **Hero:** the subject (the person, the product, its name) is the largest thing on screen, not a stat or a slogan. One primary button and at most three text links (Hick's law), not two CTAs and four links.
 - **Palette:** two tinted neutrals + one saturated accent from the subject, on one or two elements only (type-and-color.md).

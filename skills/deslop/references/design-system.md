@@ -7,7 +7,8 @@ If the project already has tokens or a component library, read them and use only
 ## Scales (everything on a 4 px grid)
 
 - **Spacing:** multiples of 4 only: 4, 8, 12, 16, 20, 24, 32, 40, 48, 64. Each step is a token with its rem value (px ÷ 16). A value like 13, 18 or 22 px is a tell of eyeballed layout.
-- **Line heights** on the 4 grid too: 12/16, 14/20, 16/24, 20/28, 24/32.
+- **Line heights** on the 4 grid too: 12/16, 14/20, 16/24, 20/28, 24/32. Headlines run tighter, near 1.1 (see web.md).
+- **Headings get more space above than below** (24 above, 8 below), so each one belongs to the text it introduces.
 - **Set line heights explicitly** (never Auto), so text blocks have predictable heights. **Align neighbours to the type stack:** an avatar beside a name and role is as tall as the two lines together (20 + 24 = 44 px text → a 44 px avatar), so tops and bottoms line up.
 - **Button heights:** 48 / 40 / 32 / 28 / 24 (see components.md for which goes where).
 - **Website type, small → large screens:**
@@ -23,7 +24,7 @@ If the project already has tokens or a component library, read them and use only
 - **Breakpoints** go where the layout actually changes, not at device names: e.g. the nav collapses to a hamburger below ~490, the sidebar appears from ~1040, with 768 between; max content width 1440. Match the developers' media queries. Columns, gutters and margins are defined per breakpoint. Design mobile-first from the smallest phone (iPhone SE width) and scale up.
 - **Measure:** body text max ~75 characters (`max-width: 75ch`); `fr` units for grid columns.
 - **Radius:** one small set (e.g. 4 / 8 / 12 / 16 / full) reused everywhere. Nested: **outer = inner + padding**. A 12 px image with 8 px padding sits in a 20 px card; 20 + 24 → 44; 24 + 32 → 56. The same radius on parent and child is the "pinched corner" tell.
-- **Shadows:** one or two, subtle, the same everywhere.
+- **Shadows:** one or two styles, subtle, the same everywhere. A style can be layered: a tight shadow plus a wide soft one in one `box-shadow` counts as one style, and reads more real than a single shadow.
 
 ## Colour tokens
 
@@ -56,10 +57,11 @@ If a component uses `grey-100` directly, changing grey-100 to restyle one avatar
 - One accent for the main action and the active indicator. Semantic colours (green gain, red alert or destructive) only where they mean something.
 - Categories don't each need a colour; photos bring colour.
 - Rainbow category chips, coloured tab bars and per-field pastel tints are tells.
+- So is a ladder of opacity variants of one colour (text at 80/60/40%, fills at 10/20%): use a few named tokens instead.
 
-**Palettes:** build a colour's scale in HSB/HSL with the hue fixed: lighter tints have lower saturation; darker shades get *more* saturation as brightness drops, so they stay rich instead of muddy. Greys are saturation 0.
+**Palettes:** build a colour's scale in OKLCH with the hue fixed and lightness in even steps: lighter tints get lower chroma; keep chroma up as lightness drops, so dark shades stay rich instead of muddy. Greys are chroma 0.
 
-**Gradients:** keep the hue constant and move only saturation and lightness across 3–4 stops (the example shown, in HSL: 0% = 250/100/90, 40% = 250/90/80, 100% = 250/70/40). Pick a light direction and keep the light end there. A two-stop light→dark gradient goes muddy in the middle; a hue jump (purple→pink) is the slop tell. (In CSS, also interpolate `in oklch`; see type-and-color.md.)
+**Gradients:** keep the hue constant and move only chroma and lightness across 3–4 stops (for example `oklch(90% 0.05 285)` at 0%, `oklch(75% 0.12 285)` at 40%, `oklch(40% 0.18 285)` at 100%). Pick a light direction and keep the light end there. A two-stop light→dark gradient goes muddy in the middle; a hue jump (purple→pink) is the slop tell. In CSS, interpolate `in oklch` too (see web.md).
 
 ## Components and names
 
@@ -86,7 +88,7 @@ If a component uses `grey-100` directly, changing grey-100 to restyle one avatar
 
 1. Every spacing and size is a multiple of 4.
 2. One radius set, nested correctly.
-3. One subtle shadow style.
+3. One subtle shadow style (layered is fine).
 4. One icon library and style, sized to the line height.
 5. Colours come only from semantic tokens; count the accents (one).
 6. Every interactive element has all its states (default, hover, focus, pressed, disabled, loading) and a dark variant.

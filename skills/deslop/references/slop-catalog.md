@@ -36,6 +36,10 @@ One tell on its own is fine. Three or more on one screen and the screen reads as
 | Browse card with a three-line blurb and a "Book now" button | Prose where facts should be | Title + rating, one grey line, price; the whole card is the target |
 | Every stat the same size | No hero, so no hierarchy | One primary number, units smaller, the rest small with muted labels |
 | Mobile screen designed to exactly one phone height | Content crammed to fit, CTA floating mid-screen | Design the full scroll; pin the CTA to the bottom |
+| Store screenshots: a purple or generic gradient, a phone centred in every panel, a long generic headline | The template every app store set starts from | The brand's own colour fills the panel, a short headline, one continuous scene (mobile.md) |
+| Labelled Like / Comment / Share pill buttons under a post | The stock action row | Icon + count only (heart 128, comment 14) |
+| Dividers everywhere | Lines doing the job spacing should do | Separate with spacing; a divider only where spacing can't do it |
+| The default `<input type="range">` slider to pick a number (an age) | The unstyled browser default | A dial: huge number, tick ruler, one accent needle (components.md) |
 | Leftover framework `<title>` ("Create Next App", "Vite + React") and no OG image | Shows up in search results and every shared link | Real title, description, OG image, favicon |
 
 ## Type
@@ -43,12 +47,15 @@ One tell on its own is fine. Three or more on one screen and the screen reads as
 | Tell | Why | Do instead |
 |---|---|---|
 | Instrument Serif headlines | The current AI-default display serif | Pick a serif with intent (see type-and-color.md) |
-| One random *italic* word in the headline | Fake emphasis; it rarely matches what's important | Emphasise with size or weight, or rewrite the line |
+| One random *italic* word in the headline | Fake emphasis; it rarely matches what's important | Emphasise with size or weight, or rewrite the line. Accent colour on the one word that names the subject or product is different: it marks meaning (type-and-color.md) |
 | ALL-CAPS eyebrows over every heading | Adds a line of text that says nothing | Remove; keep one only where it carries real info (a date, a category) |
 | Pill above the headline ("✨ Now with AI") | The most recognisable hero template | Let the headline open the page |
 | Inter / Roboto / Arial / Geist / Space Grotesk / Bricolage / Fraunces / Playfair / JetBrains Mono / Space Mono everywhere | The fonts models default to | Choose from type-and-color.md, or match the user's brand |
 | Mono font used for decoration | Mono should mean code, data or tabular values | Mono only where content is code, IDs or numbers in columns |
 | Little dots between words ("Fast · Private · Free", interpuncts) | A copy tic | Write a sentence, or use a real list |
+| Negative letter-spacing on every headline | Tight tracking applied by default | Leave tracking at the font's default unless a specific face needs it |
+| "// code breadcrumb" labels over sections | Comment-style mono labels as decoration | Remove; let the heading say it |
+| A full stop on every title, label and button | A tic | Drop them; one on a short declarative headline ("Done by morning.") is a choice |
 | Headlines that break badly (a lone word on line two) | Unbalanced wrap | `text-wrap: balance` on headings, `pretty` on paragraphs; rewrite if needed |
 
 ## Colour and surface
@@ -61,12 +68,13 @@ One tell on its own is fine. Three or more on one screen and the screen reads as
 | Cream / off-white background by default | The current "tasteful" default | Fine when it's the brand; otherwise choose a tinted neutral on purpose |
 | Monet / Renaissance paintings as backgrounds | A trend reused as filler | Use only when the brand is about it |
 | Coloured left-border callouts | A markdown-admonition look used as decoration | Plain text, a heading, or a full tinted block |
-| Liquid glass / glassmorphism everywhere | Trend-chasing; often hurts contrast | Solid surfaces; glass only with a reason (privacy glass over a password field has one) |
-| Dithering, ASCII over video, pixel loaders | 2026's trends, now tells | Use only if the brand is retro/technical, and then commit to it |
+| Liquid glass / glassmorphism everywhere | Trend-chasing; often hurts contrast | Solid surfaces; glass only with a reason (privacy glass over a password field has one). When you have one, the recipe is in web.md |
+| Dithering, ASCII over video, pixel loaders | 2026's trends, now tells | Use only if the brand is retro/technical, and then commit to it. Names and recipes, for when you have a reason, are in motion.md and web.md |
 | Brand colour used as the button fill when the label fails 4.5:1 (white on orange) | Brand ≠ action | Darken the brand for actions, or use a separate action colour (orange brand, blue buttons) |
 | Red brand on every primary button | Every action reads as "delete" | A dark neutral primary; red only for small accents and real danger |
 | Rainbow category chips, a different colour per nav icon or field group | Seven colours, seven competing signals | Neutral chrome, one accent; let photos and key numbers carry colour |
 | Pastel, washed-out primary button | Looks disabled | A saturated fill that passes contrast, or remove the button |
+| Many opacity variants of one colour (text at 80/60/40%, fills at 10/20%) | Shades invented per element | A few named tokens (design-system.md) |
 | Hex values and appearance-named tokens in components (`#1A1A1A`, `blue-500`) | Drift: each screen invents its own grey | Semantic tokens named by job (design-system.md) |
 | Two-hue gradient with a grey middle | Stops picked by eye | Fixed hue; vary saturation and lightness across 3 stops |
 | Low-contrast grey text | Looks "clean" but fails WCAG | Body text ≥ 4.5:1; secondary text still readable |
@@ -89,7 +97,7 @@ One tell on its own is fine. Three or more on one screen and the screen reads as
 | Mixed icon sets / stroke weights | Looks assembled | One set; match stroke width to the adjacent text weight |
 | Hand-drawn or AI-drawn SVG icons; icon sizes unrelated to the text (24 px icon beside 14 px text) | Off-grid and inconsistent | One library; the icon box equals the text's line height (14/20 text → 20 px) |
 | Same radius on a card and the image inside it | Pinched, uneven corners | Outer = inner + padding |
-| Disco or 3D-chrome logos, squircles for everything | Trend decoration | The brand's real mark |
+| Disco or 3D-chrome logos, squircles for everything | Trend decoration | The brand's real mark. A chrome logo is fine only when the brand is metal, audio or automotive and it's the real mark in one intro moment |
 | Embellishments (stars, swooshes, underlines drawn under keywords) | Decoration covering for weak copy | Remove; fix the copy |
 
 ## Copy
@@ -107,9 +115,10 @@ One tell on its own is fine. Three or more on one screen and the screen reads as
 | Tell | Do instead |
 |---|---|
 | Spinner that never ends / blank screen on error | Say what happened and offer a retry |
-| Validation on every keystroke from the first character | Validate on blur or submit; once a field has errored, re-check live |
+| Validation on every keystroke from the first character | Validate format on blur or submit; once a field has errored, re-check live. High-value checks (a common password, a username already taken) can show live as a neutral hint |
 | Layout jumps while loading | Reserve space: skeletons, `aspect-ratio`, fixed heights |
 | Button with only a default state; no focus ring, no loading | Default, hover, focus, pressed, disabled, loading |
 | Login card with Sign in, Sign up and Forgot password as three equal buttons | Email-first "Log in or sign up" with one Continue; social first, then "or" |
+| Confetti and an emoji thank-you modal | One product artefact (a signed letter, the receipt, the ticket) |
 | Generic success ("Success!") | A success state from the product (a boarding pass for a flight app) |
 | Bouncy, slow animations everywhere | Fast, purposeful motion (see motion.md) |

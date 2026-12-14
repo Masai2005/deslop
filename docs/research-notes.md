@@ -285,3 +285,20 @@ All 134 captions were read. The 68 design posts were watched frame by frame, of 
 - **Stagger** (animation tip lists): about 70 ms for groups of large items, about 30 ms for list rows.
 
 Kept as is: one list says `100dvh`, but the skill uses `100svh` for sections on purpose.
+
+## Fifth pass: rule-by-rule audit of the Charles reels (2026-12-14)
+
+Every rule in [charles-reels-notes.md](charles-reels-notes.md) was compared with the skill. Of 485 rules, 396 were already covered, 74 were missing and 15 conflicted. All 74 missing rules were added. Fixes for the conflicts:
+
+- **Changed the skill:**
+  - Palettes are built in OKLCH, not HSL (design-system.md had contradicted type-and-color.md).
+  - Password strength is one hint line plus an outline that closes when the password is strong, with no checklist (components.md had contradicted mobile.md).
+  - Confetti only when it comes from the product.
+  - Panel contents stagger in with the panel, not after it.
+  - A same-hue accent is allowed on a one-hue page.
+- **Kept the skill, with a qualifier:**
+  - 100svh over 100dvh.
+  - The sup line-height recipe.
+  - No bounce on everyday UI.
+  - Liquid glass, ASCII, chrome logos and flat backgrounds: recipes are given only for when the reason comes from the product.
+  - The full-stop tell applies to every title, label and button, not to one declarative headline.
