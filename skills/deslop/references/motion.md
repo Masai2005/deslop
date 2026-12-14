@@ -39,6 +39,22 @@ Motion exists to give feedback, show where something came from, and connect stat
 - `will-change: transform` on elements that stutter.
 - Turn transitions off during theme switches (`.theme-switching * { transition: none !important }`).
 
+## Navigation transitions: pick by relationship
+
+Motion tells people where they went and what changed. Without it they miss changes between screens that look alike (change blindness). Using one transition for everything, or an instant swap, is the AI default.
+
+| Relationship | Transition | Use for |
+|---|---|---|
+| Same level, structure stays (**context**) | Content cross-fades in place; tab bar, header and search never move | Switching tabs, applying a filter, a state update |
+| Deeper level (**drill**) | The list pushes out to the left as the detail slides in from the right (~300 ms); Back reverses it | List → item, feed → post, summary → full view |
+| Same object, new state (**continuity**) | The element morphs from its slot to its new size and position (shared element); the rest fades | Card → full screen, mini player → full player, grid item → product page |
+
+- **Tabs:** the underline stretches toward the new tab (leading edge first, trailing edge catching up) and ends at the new label's width. The content slides the same way, ~300–400 ms. Search and the tab row stay still.
+- **Choreograph, don't just play:** chrome leaves toward its own edge (header up, tab bar down). The hero element morphs first; secondary content fades and rises 100–200 ms later, staggered by importance. The previous layer blurs (~20) and dims for depth. The whole sequence takes ~0.6–0.8 s; closing reverses it exactly.
+- **Containers before contents:** a button grows as an empty pill first; its icon and label fade in once it has settled, so text never squashes.
+- **Easing:** a custom strong ease-out (a fast start and a long settle, e.g. `cubic-bezier(0, 0.86, 1, 1)`-like curves) instead of the default. Spinners are the exception: they rotate linearly.
+- **Write the brief:** which element moves, in which direction, what stays still, the duration and the easing. "Add a nice transition" gets you the default.
+
 ## Skip motion entirely
 
 - On things used all day (no hover animation on a list someone scans 200 times a day).

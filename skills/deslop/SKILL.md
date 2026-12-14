@@ -16,9 +16,9 @@ Looking designed is half of it. The other half is feeling obvious: people predic
 1. **Name the product's world before touching pixels.** Write one line: who uses it, where they are, and what they hold or see (e.g. a flight tracker → the sky through a plane window). Every colour, image and headline should come from this line.
 2. **Scan for slop.** Run `node scripts/slop-scan.mjs <dir>` (path relative to this skill's folder) for the mechanical tells. A clean scan is not a pass: it can't judge hierarchy, imagery or most copy. Then read the screen against the catalogue in [references/slop-catalog.md](references/slop-catalog.md). Count the hits. Three or more on one screen means rework it; don't patch it.
 3. **Strip.** Delete filler badges, eyebrows, sparkles, decorative cards, invented stats, extra CTAs and redundant labels before you add anything.
-4. **Choose the system yourself.** Pick the fonts and palette deliberately ([references/type-and-color.md](references/type-and-color.md)). If the user gives a reference site or screenshot, match it rather than inventing a style.
+4. **Choose the system yourself, and write it down before any screen.** Pick the fonts and palette deliberately ([references/type-and-color.md](references/type-and-color.md)). If the user gives a reference site or screenshot, match it rather than inventing a style. If the project has tokens or components, use only those. If not, define them first: a 4 px spacing scale, line heights, a radius set, a button height ladder, and three-layer colour tokens named by job (`color-bg-surface`, not `grey-100`). See [references/design-system.md](references/design-system.md). Every value on screen comes from that set.
 5. **Run the flow audit from [references/ux-laws.md](references/ux-laws.md) on every screen** before you build it: primary action, number of choices, what the app could infer instead of asking, memory, grouping, conventions, feedback under 400 ms, progress, the peak and the end, inline help. Your summary to the user lists what each law changed.
-6. **Build to the platform rules:** web → [references/web.md](references/web.md); mobile → [references/mobile.md](references/mobile.md). Motion for both → [references/motion.md](references/motion.md).
+6. **Build each component from its recipe** in [references/components.md](references/components.md): buttons (size ladder, emphasis ladder, six states), cards, lists, forms and pickers, dialogs and sheets, navigation, empty states, dark mode. **Build to the platform rules:** web → [references/web.md](references/web.md); mobile → [references/mobile.md](references/mobile.md). Motion for both → [references/motion.md](references/motion.md).
 7. **Apply the psychology on purpose.** Each technique needs a reason on this screen ([references/psychology.md](references/psychology.md)). Paywalls and store screenshots have recipes there.
 8. **Check against the worked examples** in [references/before-after.md](references/before-after.md) (login, OTP, like button, landing page, paywall), run the polish pass at the end of [references/web.md](references/web.md), then re-run the scan.
 
@@ -47,6 +47,10 @@ Looking designed is half of it. The other half is feeling obvious: people predic
 | Success shown as a toast, `alert()` or native `Alert` | Peak-end | A success screen showing the thing that was made, plus the next action |
 | Onboarding tour before the user does anything | Paradox of the active user | Inline hint in the empty state |
 | Buttons of equal rank in different styles; accent on everything | Similarity, Von Restorff | One style per rank; accent only on the primary action |
+| A row of identical filled buttons ("Sign in" + "Sign up", four quick actions) | Von Restorff | One filled; the rest tinted, outlined or ghost; extras behind "More" |
+| A dropdown for 4 options, a multi-select dropdown | Recognition over recall, Hick | Radios or radio cards; chips for multi-select; dropdowns for long lists only |
+| Centred card and sidebar text | Common region, alignment | One left edge; centre a single short line at most |
+| Ad-hoc values (13 px gap, a new grey, a 22 px icon by 14 px text) | Similarity | Values from the 4 px scale and tokens; icon box = line height |
 
 The full catalogue (50+ tells, each with its fix) is in [references/slop-catalog.md](references/slop-catalog.md).
 
@@ -54,7 +58,8 @@ The full catalogue (50+ tells, each with its fix) is in [references/slop-catalog
 
 - **One accent colour**, about 10% of the screen, on the thing you are selling or the primary action. Warm page → cool accent; cool page → warm accent. Pull it from the product or its photo.
 - **Hierarchy:** the most important thing is the biggest thing. One primary CTA per screen.
-- **Nested radius:** inner radius = outer radius − padding.
+- **Nested radius:** outer radius = inner radius + padding (12 + 8 → 20).
+- **Brand colour ≠ action colour:** if the button label on the brand colour is under 4.5:1, darken it or pick a separate action colour.
 - **Numbers:** tabular figures; animate only the digits that change.
 - **Every async action** gets a loading state, an error with a retry, and a success state that fits the product.
 - **Motion:** ease-out for entering, ease-in-out for moving, never ease-in for UI; 150–250 ms; press = scale 0.97; enter from scale 0.95–0.97, never 0; exits ~20% shorter than entrances; respect reduced motion.
@@ -78,4 +83,4 @@ The full catalogue (50+ tells, each with its fix) is in [references/slop-catalog
 
 ## Credit
 
-Patterns distilled from Charles Liu's ([@charles.unemployed](https://www.instagram.com/charles.unemployed/)) design series, plus the sources he credits (Emil Kowalski, Dan Liu, Jakub Antalik, Laws of UX by Jon Yablonski). The post-by-post research notes are in `docs/research-notes.md` in the source repo.
+Patterns distilled from Charles Liu's ([@charles.unemployed](https://www.instagram.com/charles.unemployed/)) design series, plus the sources he credits (Emil Kowalski, Dan Liu, Jakub Antalik, Laws of UX by Jon Yablonski), and Memorisely's ([@memorisely](https://www.instagram.com/memorisely/)) before/after UI lessons (Zander Whitehurst). The post-by-post research notes are in `docs/research-notes.md` in the source repo.

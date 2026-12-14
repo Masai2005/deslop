@@ -14,6 +14,9 @@ const EXTS = new Set([
 ]);
 const SKIP_DIRS = new Set(["node_modules", ".git", "dist", "build", ".next", ".nuxt", "out", "coverage", "Pods", ".expo", "vendor"]);
 
+// Spacing values that are off the 4 px grid (3, 5, 6, 7, 9, 10, 11, 13 ... 99); 1 and 2 are allowed for hairlines.
+const OFF4 = Array.from({ length: 97 }, (_, i) => i + 3).filter((n) => n % 4).join("|");
+
 // Each tell: id, what it is, regex, the fix. Keep regexes specific; false positives erode trust.
 const TELLS = [
   { id: "ai-gradient", what: "Indigo/violet/purple→pink gradient", re: /(from-(indigo|violet|purple|fuchsia)-\d{3}[^"'`]*to-(violet|purple|pink|fuchsia|indigo)-\d{3})|linear-gradient\([^)]*(#6366f1|#8b5cf6|#7c3aed|#a855f7|#ec4899|#4f46e5|#9333ea)[^)]*\)|colors=\{\[[^\]]*(#6366f1|#8b5cf6|#7c3aed|#a855f7|#ec4899|#4f46e5|#9333ea)/i, fix: "Colours from the product's world + one accent" },
@@ -44,6 +47,8 @@ const TELLS = [
   { id: "vh-100", what: "100vh (breaks on mobile Safari)", re: /\b100vh\b|\bh-screen\b|min-h-screen\b/, fix: "Use 100svh / h-svh for full-screen sections (100dvh only for app shells)" },
   { id: "default-title", what: "Leftover framework page title", re: /<title>\s*(Create Next App|Vite \+ (React|Vue|Svelte|TS)|React App|Svelte ?Kit App|Nuxt App)\s*<\/title>|title:\s*["'](Create Next App|Vite \+ React)["']/i, fix: "Real title, description and OG image" },
   { id: "alert-success", what: "Success shown with alert()/Alert", re: /\balert\(\s*["'`][^"'`]*(success|saved|done|thank|created|welcome)|Alert\.alert\([^)]{0,40}?(success|saved|done|thank|created|welcome)/i, fix: "A success screen showing what was made + next action (peak-end)" },
+  { id: "are-you-sure", what: "'Are you sure?' confirmation", re: /Are you sure\b/i, fix: "Title names the action (\"Delete folder?\"), one-line consequence, buttons \"Cancel\" / \"Delete\"" },
+  { id: "off-grid-spacing", what: "Spacing off the 4 px grid", re: new RegExp(`(?:\\b(?:padding|margin|gap|row-gap|column-gap)(?:-[a-z]+)?:\\s*(?:[^;{}]*\\s)?(?:${OFF4})px\\b)|(?:\\b(?:padding|margin|gap|rowGap|columnGap)(?:Top|Bottom|Left|Right|Horizontal|Vertical)?:\\s*(?:${OFF4})\\s*[,}])|(?:\\b-?(?:p|px|py|pt|pb|pl|pr|m|mx|my|mt|mb|ml|mr|gap|gap-x|gap-y)-\\[(?:${OFF4})px\\])`), fix: "Use the 4 px scale: 4, 8, 12, 16, 20, 24, 32 (references/design-system.md)" },
   { id: "no-focus", what: "Focus outline removed", re: /(:focus(?![-\w])|^\s*\*)[^{}]*\{[^}]*outline:\s*(none|0)\s*[;}](?![^}]*box-shadow)|\bfocus:outline-none\b(?![^"'`]*focus(-visible)?:ring)/i, fix: "Keep a visible :focus-visible ring" },
 ];
 
