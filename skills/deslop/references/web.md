@@ -51,16 +51,19 @@ Method that works (from the paint-chip demos): pick two base colours from one fa
 
 ## Type
 
-- Headlines: `font-size: clamp(2rem, 1rem + 5vw, 4rem)` rather than jumping at breakpoints; `text-wrap: balance`.
-- Body: `text-wrap: pretty`; 60–75 characters per line; line-height 1.4–1.6.
+- Headlines: `font-size: clamp(2rem, 1rem + 5vw, 4rem)` rather than jumping at breakpoints; `text-wrap: balance`; tight leading (`h1 { line-height: 1.1 }`).
+- Headings get more space above than below (`h2 { margin: 24px 0 8px }`), so they belong to the text that follows.
+- All-caps labels ("SETTINGS") get positive `letter-spacing`.
+- Body: `text-wrap: pretty`; 60–75 characters per line; line-height 1.4–1.6. In multi-column text, set `orphans` and `widows` so no lone line is stranded at the top of a column.
 - Links: `text-underline-offset: 0.2em`.
 - Numbers in tables, prices, counters: `font-variant-numeric: tabular-nums`.
+- A price and its unit sit on one baseline (`$24` + `/ month`): `.price { display: flex; align-items: baseline }`.
 - Acronyms: `font-variant-caps: all-small-caps`.
 - Curly quotes and apostrophes (“ ” ’), never straight.
 - Tabs and toggles that bold on select: reserve the bold width (stack a hidden bold copy in the same grid cell) so the layout doesn't shift.
 - Labels and buttons: `text-box-trim: trim-both; text-box-edge: cap alphabetic` for true vertical centring (where supported).
 - Superscripts: `sup { line-height: 0; position: relative; vertical-align: baseline; top: -0.5em; }`.
-- File names: truncate the middle so the extension stays visible.
+- File names: truncate the middle so the extension stays visible ("Q4 board update fina….pdf"): `.file { display: flex }`, `.name { overflow: hidden; text-overflow: ellipsis; white-space: nowrap }`, `.ext { flex-shrink: 0 }`.
 - Card titles: clamp to two lines.
 - Narrow columns: `hyphens: auto` with `lang="en"` on `<html>`.
 - No thin, small text: under ~16 px, use regular weight (400+); hairline weights (100–300) vanish at small sizes and on low-DPI screens.
@@ -76,7 +79,9 @@ Method that works (from the paint-chip demos): pick two base colours from one fa
 - Add a little film grain over large gradients to kill banding.
 - **All shades of one hue.** Greys, surfaces and borders tinted toward the same hue. Mixing a cool grey border with a warm beige surface is a common AI tell.
 - **Eased gradients and fades.** A straight `linear-gradient(transparent, black)` leaves a visible hard line where it ends. Use several stops along an ease curve (or a tool like "easing gradients") for image fades and scrims.
-- **Tint shadows on colour.** On a coloured background, a grey shadow looks dirty: use a darker shade of the background hue (`box-shadow: 0 8px 24px oklch(45% 0.15 50 / 0.35)` on orange).
+- **Tint shadows on colour.** On a coloured background, a grey shadow looks dirty: use a darker shade of the background hue (`box-shadow: 0 8px 24px oklch(45% 0.15 50 / 0.35)` on orange). Layer a tight and a wide soft shadow rather than one (see design-system.md).
+- **Tint text on colour too.** Text on a coloured surface is a darker shade of that surface's hue, not black or grey (deep amber text on an amber trial banner).
+- **Textured or image backgrounds stay in one hue** with low internal contrast, so text over them stays readable.
 - **Semantic colours from the palette.** Keep success/error meaning, but shift the green and red to sit in the brand's palette (same lightness and chroma as the accent).
 - **Urgency in words, not only red.** "Due Aug 9" in red is invisible to colour-blind users; write "Overdue: due Aug 9" or add an icon.
 - Product shots on white: `mix-blend-mode: multiply` to drop the white box.
@@ -85,10 +90,10 @@ Method that works (from the paint-chip demos): pick two base colours from one fa
 
 - Wrap inputs in a `<form>` with `onSubmit`, so Enter submits.
 - Disable the submit button while the request runs and change its label ("Saving…"), so a double click can't submit twice.
-- Validate on blur or submit. After a field has shown an error, re-check it live as the user types (reward early, punish late).
+- Validate on blur or submit for format errors. After a field has shown an error, re-check it live as the user types (reward early, punish late). The exception is a high-value check (a common password, a taken username): show it live while typing, as a neutral hint, not error styling.
 - Request failed → say what happened + a retry button. Never an endless spinner or a blank screen.
 - Optimistic updates for cheap actions (like, save, toggle); roll back on failure.
-- Toasts: pause the timer on hover and while the tab is hidden.
+- Toasts: pause the timer on hover and while the tab is hidden. More padding on the sides than top and bottom, like buttons, chips and pills (see components.md).
 - Small icon buttons: keep the icon small, give it a 44 px hit area with a pseudo-element (`::before { position: absolute; inset: -10px; }`).
 - Hover effects only for real pointers: `@media (hover: hover) and (pointer: fine)`.
 - Popovers and menus grow from their trigger (`transform-origin` at the button), not from the centre of the screen.
@@ -97,7 +102,7 @@ Method that works (from the paint-chip demos): pick two base colours from one fa
 - Motion runs at 60 fps: animate only `transform` and `opacity`; anything under 24 fps reads as broken.
 - Carousels: fade the edges with a mask (`mask: linear-gradient(90deg, transparent, black 15%, black 85%, transparent)`).
 - Empty states: say what goes here and give the one action that fills it.
-- AI/chat UIs: tappable prompt suggestions instead of an empty box (recognition over recall); citations open from their own number; reserve paragraph space before streaming text in; ask before the AI changes user data.
+- AI/chat UIs: tappable prompt suggestions instead of an empty box (recognition over recall); citations open from their own number; reserve paragraph space before streaming text in; ask before the AI changes user data. Set the streamed answer and the headline in a reading serif on a plain page; the all-sans purple chat widget is the default look.
 
 ## Sharing and meta
 
@@ -111,6 +116,13 @@ Big effects (shaders, 3D, parallax) are slop when they're generic, and memorable
 - A desert-wind clothing brand ("Harmattan"): grainy sand-coloured gradient, then the model's coat breaking out of the frame.
 - A calligraphy studio ("One stroke. No undo."): paper with a slight 3D bend, then a brush stroke drawing itself once.
 - An iceberg-data product ("Nine tenths unseen."): 3D parallax on the tip, god rays, then the scroll reveals the whole iceberg below the waterline.
+- A portfolio: the projects as one distinctive interactive component drawn from the work (a record wall, a book flip, a particle morph per project), not the default grid of cards.
+
+**One signature effect per page**, not ten. Named effects you can ask for are in motion.md (Vocabulary), under the same test.
+
+- **Shader backgrounds** (grain gradients, prism): build them with a shader library (shaders.paper.design, canvasui.dev), not hand-written CSS gradients.
+- **Libraries:** ShaderGradient (grainy moving gradients), Paper Shaders / Liquid Logo, WebGL Fluid Simulation (fluid that follows the cursor), three-geospatial (volumetric clouds on real 3D maps), React Three Fiber (start from its examples), Spark (3D scans that dissolve on scroll), Canvas UI (shaders on real HTML), Pokemon Cards CSS (holo tilt card for a welcome, discount or pricing moment), Pretext (text layout).
+- **Liquid glass, when you have a reason:** one lens over a huge display headline that it visibly bends, refracting at the edge. Pick the blur by material: rainbow dispersion at the edge (prism), heavy blur (thick), no blur with a clear centre (crystal), light frost (veil). ASCII and pixel effects follow the same rule: only when the brand is about them.
 
 Skip the effect when it doesn't say anything the headline doesn't. Respect `prefers-reduced-motion` with a still frame of the final state.
 

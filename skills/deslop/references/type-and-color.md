@@ -27,11 +27,12 @@ Rules: one family (or one display + one text face) per product. Mono only for co
 ## Colour: the accent method
 
 1. **Base colours from the product's world.** Two or three swatches from one family: a background (≈60%), a secondary surface or text colour (≈30%).
-2. **One accent (≈10%)**, contrasting in temperature: warm page → cool accent, cool page → warm accent. Use the colour wheel; the complement or a split-complement works.
-3. **The accent is often already in the product.** Pull it from the hero photo or the object (glacier blue from the ice; velvet green from the chair).
-4. **The accent goes on whatever you're selling**: the primary CTA, the product, the price. Nowhere decorative.
-5. **Less is more.** If the accent appears in more than two or three places on a screen, it stops working (Von Restorff: the one thing that's different is the one people remember).
-6. **Don't pick an accent just because you like it.** It must fit the base colours and the subject.
+2. **One accent (≈10%)**, contrasting in temperature: warm page → cool accent, cool page → warm accent. Use the colour wheel; the complement or a split-complement works. A darker or duller shade of the base's own hue fails: oxblood on a blush base reads boring, jade on it reads expensive. The one same-hue exception: on a one-hue page, a much brighter, more saturated version of that hue, on the product only (pale gold page → glowing gold).
+3. **The accent is often already in the product.** Pull it from the hero photo or the object (glacier blue from the ice; velvet green from the chair). Or let it show what the headline promises: FIZZY → lime fizz; "The sky indoors" → glowing galaxy cyan.
+4. **The accent goes on whatever you're selling**: the primary CTA, the product, the price. Nowhere decorative. It may also colour **one headline word**: the word that names the subject or product (GLACIER, MIDNIGHT, LAYERS). That's colour on the word that carries the meaning; the italic-word tell is style on a random one.
+5. **Scale it to the brand's tone.** Luxury gets a small touch of glow on the product (a watch dial). A loud brand on a loud base (lime + black) can take a second loud colour (hot pink) as its accent.
+6. **Less is more.** If the accent appears in more than two or three places on a screen, it stops working (Von Restorff: the one thing that's different is the one people remember).
+7. **Don't pick an accent just because you like it.** It must fit the base colours and the subject.
 
 **The recipe in one line:** two tinted neutrals (one light, one dark, both leaning toward the subject's hue) + one saturated accent taken from the subject, used on one or two elements only (usually the primary button and the thing being sold). The two neutrals alone look grey and unfinished; the accent is what makes the palette.
 - Greek hotel: whitewash + olive → bougainvillea pink on the flowers and the booking button.
@@ -57,5 +58,7 @@ Examples that work:
 ## Styles worth doing on purpose (not by default)
 
 - **Neo-Swiss:** big sans title, strict grid, one B&W photo, one loud colour; add grain, a huge title, foreign script used as shape.
-- **Editorial:** a real serif, generous margins, real photography.
-- Retro/technical (dithering, pixel type, ASCII): only when the brand is about it, and then fully committed.
+- **Editorial:** a real serif, generous margins, real photography. Wrap text around images and shapes (`shape-outside`; Pretext for moving shapes) instead of rectangular blocks.
+- **Name a print genre, not "modern/clean":** Mexico '68 optical art, NASA graphics standards manual, Braun/Dieter Rams, VHS covers, jet-age airline posters, Koichi Sato gradients, one-colour perfume ads, '50s Fortune covers, Googie signs, Dark Deco.
+- **Background treatments:** a flat colour field is still a valid default. When the subject suggests a texture, pick one from it: felt, fluted glass, thermal gradient, water ripples, speckled graphite, single-hue landscape, blueprint grid (engineering), halftone, grainy gradient, grass (outdoors), paper, contour lines, cloud sky, lens distortion, stippled gradient, square-dot grid, blurred photo, iridescent shapes, impressionist painting. Keep it to one hue with low internal contrast so text stays readable (see web.md).
+- Retro/technical (dithering, dithered images, pixel type, pixel mosaic, ASCII): only when the brand is about it, and then fully committed. Otherwise they're tells.

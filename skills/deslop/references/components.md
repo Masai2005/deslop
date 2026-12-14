@@ -16,7 +16,7 @@ AI knows what a component looks like. It doesn't know when it's the right one, o
 
 Marketing surfaces get bigger buttons than app surfaces. On touch, keep a 44 pt / 48 dp hit area even when the visible button is smaller.
 
-**Padding:** side padding is about twice the vertical padding, so the label fills about half the button's height. A cramped `8px 8px` looks like a tag, and a tall `16px 16px` looks like a tile. On the 4 px grid: `8px 16px` (32), `12px 24px` (40 to 48 with a 16–24 px line height), or fix the height from the ladder and set side padding to half of it (40 → 20). Labels never wrap (`white-space: nowrap`). If a label won't fit on one line, shorten it, because a two-line button stops reading as a button.
+**Padding:** side padding is about twice the vertical padding, so the label fills about half the button's height. A cramped `8px 8px` looks like a tag, and a tall `16px 16px` looks like a tile. On the 4 px grid: `8px 16px` (32), `12px 24px` (40 to 48 with a 16–24 px line height), or fix the height from the ladder and set side padding to half of it (40 → 20). Labels never wrap (`white-space: nowrap`). If a label won't fit on one line, shorten it, because a two-line button stops reading as a button. The same goes for toasts, chips and pills: more padding on the sides than on top and bottom (a toast at `12px` all round looks like a box).
 
 **Emphasis ladder:** primary (filled), secondary/tonal (tinted fill), tertiary (outline or neutral fill), ghost/text. **One filled button per view or cluster.** Everything else steps down.
 - Header pair: "Sign in" ghost + "Sign up" filled. Returning users know where to go; new users need the nudge.
@@ -42,6 +42,8 @@ Marketing surfaces get bigger buttons than app surfaces. On touch, keep a 44 pt 
 
 **Count the anchor points.** Every centred line adds two ragged edges. Left-align card content so there's one left edge; centre only a single short line (an empty-state title).
 
+**Cut the padding.** Generated cards are over-padded. Tighten it until the content reads before the box.
+
 **Browse/product card** (a listing, rental or product), in order:
 1. The image is the hero; it carries carousel dots for more images instead of more text.
 2. Title on one line, in plain words ("Cabin in Dorset", not "The Cabin, Dorset"). Rating on the same row, right-aligned: one star + "4.65" + a muted count. People scan an F-shape: name first, then a glance right for the score.
@@ -53,7 +55,7 @@ Marketing surfaces get bigger buttons than app surfaces. On touch, keep a 44 pt 
 
 **Pricing card:**
 - Plan name left-aligned with a one-line "for whom" under it.
-- Then the price: a big number, a small grey "per user / month, billed annually", and a smaller "or $32 billed monthly".
+- Then the price: a big number, a small grey "per user / month, billed annually", and a smaller "or $32 billed monthly". The number and its unit share a baseline (`.price { display: flex; align-items: baseline }`).
 - The **CTA comes right under the price, above the feature list.** It's filled on the recommended plan and outlined on the others (one filled button across the row).
 - Price + CTA can sit on a faint tinted band.
 - Features are introduced with "Everything in Basic, plus:" and small outlined checks, not filled blue circles.
@@ -69,7 +71,7 @@ Marketing surfaces get bigger buttons than app surfaces. On touch, keep a 44 pt 
 
 **Stat / activity card:**
 0. Before styling, mark the regions: header, Primary (one), Secondary, media. If two stats look equally loud, that's the bug.
-1. Pick the one hero number and make it big; units are smaller than the digits ("35m 37s"). A status ("New PB") is a small pill beside it.
+1. Pick the one hero number and make it big; units are smaller than the digits ("35m 37s"). A status ("New PB") is a small pill beside it. The gap between the big number and its small label equals the label's text height.
 2. Secondary stats are small, with a grey label above each value, in a compact row or column, not label-left/value-right rows.
 3. Relative time ("1 day ago"), not a timestamp.
 4. An achievement is a small tag attached to the data, not a saturated full-width band.
@@ -104,6 +106,7 @@ Marketing surfaces get bigger buttons than app surfaces. On touch, keep a 44 pt 
 | Up to ~7 options, single choice | Visible radio list or radio cards: all comparable at once, one tap |
 | Several options, multi-select, known set | Toggle chips (selected = dark outline) |
 | A number in a small range | Stepper |
+| A number on a wide scale (age, weight) | A dial, not the default `<input type="range">`: the huge number as the focal point, a tick ruler with one accent needle, the whole card as the drag area. On pointer devices a hover glow shows it can be dragged (motion.md) |
 | Long or unknown list (countries, time zones) | Dropdown with search, or autocomplete |
 
 - **Labels are the question being answered** ("How large is your team?", "What tools do you use?"). Labels stay visible: either outside the field, or a floating label that stays visible once typed. Never placeholder-only labels.
@@ -120,7 +123,8 @@ Marketing surfaces get bigger buttons than app surfaces. On touch, keep a 44 pt 
 **Password field:**
 - Left-aligned heading in sentence case ("Create a secure password").
 - A field on a slightly recessed fill, with Show/Hide inside on the right.
-- A live requirements list that ticks as each rule passes (grey until met), plus a strength bar with a word ("Weak" → "Excellent"), not colour alone.
+- One hint line under the field ("8+ characters with a capital, a number and a symbol"). Strength shows as the field's outline closing into a full shape when the password is strong (mobile.md). No red/green requirements checklist and no strength bar with a word; a text status for screen readers is fine.
+- Catch common passwords ("Password1!") while typing, as a neutral hint.
 - A full-width, high-contrast "Continue" (not ALL CAPS).
 - "Forgot password?" small, below the button, not competing with the field.
 
@@ -138,6 +142,8 @@ Marketing surfaces get bigger buttons than app surfaces. On touch, keep a 44 pt 
 - The body names the exact object and the consequence ("This will permanently delete "Project brief.pdf".").
 - The buttons repeat the action: "Cancel" (secondary, left) and "Delete file" (destructive, right, the only red).
 - Close icon top-right; title, body and actions left-aligned; sentence case.
+
+**Dialog and form footers:** keep a destructive action away from Save. Delete goes to the far left (`margin-right: auto`); Cancel and Save sit together on the right.
 
 - Overlays dim what's behind them with a solid scrim (~65% black in the demos; lighter on light UIs). Don't blur the page behind an everyday dialog: that's glassmorphism. Blur belongs only to the brief depth effect in a screen transition (motion.md). Click outside to dismiss. On mobile they slide up from the bottom with an ease-out of ~300 ms.
 
@@ -177,7 +183,7 @@ Marketing surfaces get bigger buttons than app surfaces. On touch, keep a 44 pt 
 
 ## Banners, notices and empty states
 
-- **Notice/banner:** brand or status colour at ~20% opacity as the fill, plus a 1 px stroke in the full colour. Title and body 4 px apart, 16 px padding, body capped at 2 lines. Buttons are an optional slot, not a second component.
+- **Notice/banner:** a light tint of the brand or status colour as the fill (a named token, not an ad-hoc opacity), plus a 1 px stroke in the full colour. Title and body 4 px apart, 16 px padding, body capped at 2 lines. Text on the fill is a darker shade of its hue, not black or grey (web.md). Buttons are an optional slot, not a second component.
 - **Empty states:** a large on-brand illustration of the subject (not a tiny stock icon), a headline saying what's missing ("You don't have any projects yet"), one helper line, and one primary action that creates the first item. Illustration and a touch of motion are allowed here, and almost nowhere else.
 - **Pagination and calendar cells:** equal fixed-size cells. Hover is a light tint; selected is a solid fill with white text.
 - **Loading:** spinners rotate linearly (a spinner shouldn't ease); "Loading…" dots cycle so the screen reads as alive. Prefer skeletons for content.

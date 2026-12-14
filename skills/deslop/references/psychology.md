@@ -41,5 +41,9 @@ The laws (Hick, Fitts, Jakob, Tesler, Von Restorff, proximity, peak-end and the 
 | Mental simulation | Show them using it in the real setting |
 | Curiosity gap | Tease the result before the reveal |
 | Loss aversion / FOMO / scarcity | Only when true. Fake countdowns and fake scarcity are dark patterns; don't build them |
+| Variable reward | Random rewards pull harder than fixed ones (a gift box, "+50 dice rolls"). Only when true and in the user's interest; never as a slot machine for spend |
+| Tamagotchi effect | People bond with things that need their care. Only when true and in the user's interest |
+| Status | Rank badges for real achievement (a shield tier). Only when true and in the user's interest |
+| Social currency | A shareable stat card ("You were in the top 0.x% of listeners this year"). Only when true and in the user's interest |
 
-Never build: fake timers, hidden cancel flows, pre-checked add-ons, confirm-shaming copy, made-up social proof.
+Never build: fake timers, hidden cancel flows, pre-checked add-ons, confirm-shaming copy, made-up social proof, sunk-cost traps (manufactured scarcity of moves or lives, "Out of moves, 1 left", to pressure a purchase).
